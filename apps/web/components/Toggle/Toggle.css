@@ -1,0 +1,47 @@
+/* MAX — Toggle (MAX-DESIGN.md §9.4) */
+
+.tg {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  width: 100%;
+  gap: var(--s-3);
+  background: none;
+  border: 0;
+  cursor: pointer;
+  min-height: 44px;
+  color: var(--ink);
+  font-family: var(--font-sans);
+  font-size: var(--t-body);
+  text-align: left;
+}
+
+.tg__track {
+  width: 36px;
+  height: 20px;
+  border-radius: 10px; /* İSTİSNA: fiziksel anahtar metaforu (§9.4) */
+  background: var(--surface-raised);
+  border: 1px solid var(--hairline);
+  position: relative;
+  display: inline-block;
+  flex: none;
+}
+
+.tg__thumb {
+  position: absolute;
+  top: 2px;
+  left: 2px;
+  width: 16px;
+  height: 16px;
+  border-radius: 50%;
+  background: var(--ink);
+  transition: transform var(--d-fast) var(--ease), background var(--d-fast) var(--ease);
+}
+
+.tg[aria-checked='true'] .tg__track {
+  background: var(--you-dim);
+}
+.tg[aria-checked='true'] .tg__thumb {
+  transform: translateX(16px);
+  background: var(--you);
+}

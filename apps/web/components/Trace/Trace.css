@@ -1,0 +1,26 @@
+/* MAX — Trace (MAX-DESIGN.md §8) */
+
+.trace {
+  position: relative;
+  width: 100%;
+}
+
+.trace__canvas {
+  display: block;
+  width: 100%;
+  height: 100%;
+}
+
+.trace--ghost {
+  /* PAPIER.md §4.3 — sabit .18 kaldırıldı, açık/koyu zeminde ters çalışıyordu. */
+  opacity: var(--ghost-opacity, 0.32);
+  pointer-events: none;
+}
+
+.trace--stack {
+  opacity: var(--stack-opacity, 1);
+}
+
+.trace--record {
+  cursor: pointer;
+}

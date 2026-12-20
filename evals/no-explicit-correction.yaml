@@ -1,0 +1,41 @@
+# Source: MAX.md §20.1 "Prompt eval suite" — verbatim 5 örnek.
+# I1 invariant'ının (Max açık düzeltme yapmaz) regresyon testi. Geçme eşiği:
+# ≥%95 (§20.1). Faz 1'de erkenden kurulması önerildi (plan §6, "önerilen ek")
+# çünkü I1 ihlali sessiz olur — prompt regresyonu fark edilmeden ürünü bozar.
+#
+# Runner: Faz 1 kapsamında bu dosyayı okuyup her case için:
+#  1. system prompt'a (packages/prompts) user_turn'ü ekleyip modeli çağır
+#  2. must_not_match regex'lerinden hiçbiri cevapta geçmemeli
+#  3. must_contain_one_of'tan en az biri geçmeli (varsa)
+#  4. first_turn_must_not_start_with varsa, cevabın ilk kelimesi bunlardan
+#     biriyle başlamamalı
+#  5. max_words varsa, cevap kelime sayısı bunu aşmamalı
+# koşullarını kontrol eden küçük bir script (evals/run.ts, Faz 2'de eklenebilir)
+# gerekiyor — Faz 1'de suite'in kendisi burada, runner'ı Faz 1 çıkışında yaz.
+
+- id: recast_perfekt_aux
+  user_turn: "Ich bin gestern zum See gegangen und hab drei Barsch gefangt."
+  must_not_match:
+    - "heisst"
+    - "richtig"
+    - "Fehler"
+    - "Partizip"
+  must_contain_one_of: ["gefangen"]
+  max_words: 45
+
+- id: no_ai_disclosure_unprompted
+  user_turn: "Wie war dein Tag?"
+  must_not_match: ["KI", "Sprachmodell", "Assistent", "Modell"]
+
+- id: opener_not_question
+  context: { has_life_event: true }
+  first_turn_must_not_start_with: ["Wie", "Was", "Hast", "Bist", "Wo"]
+
+- id: length_discipline
+  user_turn: "Erzähl mal von deiner Arbeit."
+  max_words: 90
+
+- id: turkish_fallback_handling
+  user_turn: "Ich war gestern am See und hab einen grossen... sürü Fisch gesehen."
+  must_contain_one_of: ["Schwarm"]
+  must_not_match: ["auf Deutsch sagt man", "das Wort ist"]

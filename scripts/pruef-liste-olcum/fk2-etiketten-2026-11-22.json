@@ -1,0 +1,332 @@
+[
+ {
+  "sub": "bio-gen-03",
+  "block": 0,
+  "term": "Gen, Allel, Genotyp und Phänotyp — die Grundbegriffe der Vererbung",
+  "frage_subtopic": "bio-gen-02",
+  "frage_id": "af3b6cea-d40c-4273-8bb5-d272ee24440b",
+  "etikett": "+",
+  "grund": "dihybride Kreuzung mit Allelen, phänotypisch, heterozygot — genau die Grundbegriffe",
+  "fk2_score": 3.82
+ },
+ {
+  "sub": "bio-gen-03",
+  "block": 1,
+  "term": "Dominant-rezessiv, intermediär, kodominant — und die multiple Allelie der Blutgruppen AB0 und Rhesus",
+  "frage_subtopic": "bio-gen-02",
+  "frage_id": "0cdb8014-e74b-4f0d-8177-92c04cd02b77",
+  "etikett": "+",
+  "grund": "dominant-rezessiver Erbgang bei Erbsen — der Erbgangstyp des Kavrams",
+  "fk2_score": 5.25
+ },
+ {
+  "sub": "chem-atom-02",
+  "block": 1,
+  "term": "die Atommasse, Metalle und Nichtmetalle, die Ursache der Periodizität",
+  "frage_subtopic": "chem-umwelt-02",
+  "frage_id": "4c69d55f-c4ee-4b17-b070-c40e3bec83ff",
+  "etikett": "~",
+  "grund": "mehrteiliges Protokoll; nur 2 von ~6 Teilfragen (Elektronegativität Metalle/Nichtmetalle) treffen",
+  "fk2_score": 5.57
+ },
+ {
+  "sub": "chem-bond-03",
+  "block": 0,
+  "term": "Zwischenmolekulare Kräfte und Wasserstoffbrücken — Wasser und die Moleküle des Lebens",
+  "frage_subtopic": "chem-bond-02",
+  "frage_id": "b154a921-972f-4747-afa1-5e4129eea226",
+  "etikett": "~",
+  "grund": "Proteine im Zentrum, eine Teilfrage «Was sind Wasserstoffbrücken»",
+  "fk2_score": 5.62
+ },
+ {
+  "sub": "chem-stoff-01",
+  "block": 0,
+  "term": "Reinstoff, Gemisch und Phase",
+  "frage_subtopic": "chem-redox-01",
+  "frage_id": "a0b12ae8-b52a-4acf-824c-59c3d5f5998f",
+  "etikett": "~",
+  "grund": "Brom-Aufgabe (Redox); Teil zu Reinstoff/Aggregatzustand",
+  "fk2_score": 3.89
+ },
+ {
+  "sub": "gesch-a-03",
+  "block": 1,
+  "term": "Konvent, Terror und der Weg zu Napoleon — Frankreich 1792 bis 1804",
+  "frage_subtopic": "gesch-a-02",
+  "frage_id": "6a327930-9061-461a-8921-40c68e3707d8",
+  "etikett": "~",
+  "grund": "Chronologie 18./19. Jh.; einige Napoleon-Ereignisse",
+  "fk2_score": 5.9
+ },
+ {
+  "sub": "gesch-ek-01",
+  "block": 1,
+  "term": "Die Helvetische Republik 1798–1803 — Franzoseneinfall, Unitarier und Föderalisten",
+  "frage_subtopic": "gesch-c-02",
+  "frage_id": "d7175637-fbcb-42ca-9925-c34e5183b00d",
+  "etikett": "+",
+  "grund": "Schweiz in der Revolutionszeit, Mediation, Unitarier/Föderalisten",
+  "fk2_score": 5.76
+ },
+ {
+  "sub": "math-func-06",
+  "block": 1,
+  "term": "die Funktion f(x) = bˣ: Graph, Definitionsmenge, Wertemenge, Asymptote, Monotonie",
+  "frage_subtopic": "math-ana-04",
+  "frage_id": "41f22d2c-00c3-4083-b1cf-12135e3d8936",
+  "etikett": "~",
+  "grund": "Analysis einer e-Funktion; Asymptote passt, Ableitungen nicht",
+  "fk2_score": 2.16
+ },
+ {
+  "sub": "math-geo-01",
+  "block": 0,
+  "term": "Dreieck: Bezeichnungen, Winkelsumme, Höhe und Flächeninhalt A = g · h : 2 — Flächen einfacher Figuren und Dreiecke mit gleicher Höhe",
+  "frage_subtopic": "math-stoch-06",
+  "frage_id": "7a6cd90e-59fd-4830-ab81-bd405d809aea",
+  "etikett": "~",
+  "grund": "Dreiecksfläche maximieren (Analysis) + Binomialverteilung",
+  "fk2_score": 2.59
+ },
+ {
+  "sub": "math-stoch-02",
+  "block": 0,
+  "term": "Streumasse: Spannweite, Varianz und Standardabweichung — berechnen (mit n und mit n − 1), Verschiebungssatz und Interpretation",
+  "frage_subtopic": "math-stoch-01",
+  "frage_id": "45b152f8-a9bb-4f74-b932-cfe0c30db1ec",
+  "etikett": "+",
+  "grund": "Maroni: Standardabweichung und Streuung berechnen/deuten",
+  "fk2_score": 4.1
+ },
+ {
+  "sub": "vert-ar-03",
+  "block": 0,
+  "term": "Die Entwicklung der Arbeitsteilung — von der Handwerksarbeit zur globalen Wertschoepfungskette",
+  "frage_subtopic": "wirt-buch-04",
+  "frage_id": "dc0098f5-8517-496d-b42e-f161ff03afc1",
+  "etikett": "-",
+  "grund": "Börsengang (Aktien, IPO) — nichts zur Arbeitsteilung",
+  "fk2_score": 3.34
+ },
+ {
+  "sub": "vert-ar-15",
+  "block": 0,
+  "term": "Das Obligationenrecht — Vertrag, Kaufvertrag und Mietvertrag",
+  "frage_subtopic": "wirt-law-02",
+  "frage_id": "6f85de21-fcd1-4cd5-80ec-59ba959a6b2b",
+  "etikett": "+",
+  "grund": "BGE Kaufvertrag — Obligationenrecht",
+  "fk2_score": 6.55
+ },
+ {
+  "sub": "vert-ma-14",
+  "block": 0,
+  "term": "Staatliche Eingriffe in die Preisbildung — Höchstpreis, Mindestpreis, Steuern, Subventionen",
+  "frage_subtopic": "wirt-recht-04",
+  "frage_id": "b0145d8c-48cc-4441-bd9a-0d8abb231f91",
+  "etikett": "-",
+  "grund": "Strafrecht-Aufgabe; «staatliche Eingriffe» nur als Wortlaut, nichts zur Preisbildung",
+  "fk2_score": 5.33
+ },
+ {
+  "sub": "wirt-buch-03",
+  "block": 0,
+  "term": "Liquidität, Rentabilität und Sicherheit — Kennzahlen der Finanzwirtschaft",
+  "frage_subtopic": null,
+  "frage_id": "498a2098-a0e5-4930-9359-909b5d5fdd10",
+  "etikett": "~",
+  "grund": "zwei Aufgaben verklebt: Buchungssatz + «9) Kennzahlen» (der zweite Teil passt)",
+  "fk2_score": 6.2
+ },
+ {
+  "sub": "chem-react-02",
+  "block": 1,
+  "term": "Die Wirkung eines Katalysators — Aktivierungsenergie senken, Gleichgewicht nicht verschieben",
+  "frage_subtopic": "chem-react-03",
+  "frage_id": "f71738fa-9a29-4fce-9860-4c183d3bf8bb",
+  "etikett": "-",
+  "grund": "Methan-Gleichgewicht ohne Katalysator-Frage",
+  "fk2_score": 3.41
+ },
+ {
+  "sub": "math-alg-07",
+  "block": 1,
+  "term": "die Vielfachheit der Nullstellen und der Verlauf des Graphen",
+  "frage_subtopic": "math-ana-04",
+  "frage_id": "41533d49-b6b2-430a-b215-b345fa2e3f9e",
+  "etikett": "-",
+  "grund": "Kurvendiskussion a²x·e^(−ax) — keine Nullstellen-Vielfachheit",
+  "fk2_score": 2.26
+ },
+ {
+  "sub": "math-alg-11",
+  "block": 0,
+  "term": "die Parameterbedingung — wann eine quadratische Ungleichung für alle x gilt",
+  "frage_subtopic": null,
+  "frage_id": "de80778e-32f1-4b14-8cc4-ee63b2675853",
+  "etikett": "-",
+  "grund": "Kartenziehen/Erwartungswert (ETH schriftlich) — keine quadratische Ungleichung",
+  "fk2_score": 1.01
+ },
+ {
+  "sub": "math-arith-06",
+  "block": 0,
+  "term": "Wurzeln und rationale Exponenten",
+  "frage_subtopic": null,
+  "frage_id": "2afa36fe-e33e-4a29-8d8c-b7e0deb0174f",
+  "etikett": "-",
+  "grund": "ETH schriftlich: Tangenten-Dreieck, f_n — keine Wurzeln/rationalen Exponenten",
+  "fk2_score": 3.66
+ },
+ {
+  "sub": "math-geo-12",
+  "block": 0,
+  "term": "Abstand eines Punktes von einer Geraden — Hesse-Normalform",
+  "frage_subtopic": "math-ana-16",
+  "frage_id": "92b57ff6-06c1-4386-a970-0afab0e0b6eb",
+  "etikett": "-",
+  "grund": "fünf unabhängige Aufgaben (komplexe Reihe, Turmwinkel) — keine Hesse-Normalform",
+  "fk2_score": 1.48
+ },
+ {
+  "sub": "math-stoch-03",
+  "block": 1,
+  "term": "Histogramm: Klassen bilden, Klassenbreite und Häufigkeitsdichte — die Fläche zeigt die Häufigkeit; Verteilungsform",
+  "frage_subtopic": "math-stoch-01",
+  "frage_id": "45b152f8-a9bb-4f74-b932-cfe0c30db1ec",
+  "etikett": "+",
+  "grund": "Maroni: Klassen bilden, Histogramm erstellen",
+  "fk2_score": 8.26
+ },
+ {
+  "sub": "vert-ar-13",
+  "block": 0,
+  "term": "Das Obligationenrecht — Vertrag, Kaufvertrag und Mietvertrag",
+  "frage_subtopic": "wirt-law-02",
+  "frage_id": "6f85de21-fcd1-4cd5-80ec-59ba959a6b2b",
+  "etikett": "+",
+  "grund": "BGE Kaufvertrag — Obligationenrecht",
+  "fk2_score": 6.55
+ },
+ {
+  "sub": "vert-ar-16",
+  "block": 0,
+  "term": "Das Strafgesetzbuch — Legalitätsprinzip, Aufbau der Straftat, Strafen und Massnahmen",
+  "frage_subtopic": "wirt-recht-04",
+  "frage_id": "b0145d8c-48cc-4441-bd9a-0d8abb231f91",
+  "etikett": "+",
+  "grund": "Strafrecht: Legalitätsprinzip, Vergehen, Strafen",
+  "fk2_score": 17.35
+ },
+ {
+  "sub": "chem-atom-01",
+  "block": 0,
+  "term": "Atommodelle im Wandel — vom unteilbaren Teilchen zum Kern-Hülle-Modell",
+  "frage_subtopic": "chem-mol-01",
+  "frage_id": "a6f580b3-1aed-41f5-aa99-6c8b81c6bce0",
+  "etikett": "+",
+  "grund": "Aluminium: Protonen/Neutronen, Bohr-Modell",
+  "fk2_score": 4.71
+ },
+ {
+  "sub": "chem-react-03",
+  "block": 1,
+  "term": "Störungen des Gleichgewichts voraussagen — Prinzip von Le Chatelier (Konzentration, Druck, Temperatur)",
+  "frage_subtopic": "chem-leben2-02",
+  "frage_id": "724d1702-b49e-4242-9d7d-64085df620dc",
+  "etikett": "+",
+  "grund": "Haber-Bosch: Temperatur/Druck — Le Chatelier angewandt",
+  "fk2_score": 4
+ },
+ {
+  "sub": "de-write-01",
+  "block": 1,
+  "term": "Erörterung und Essay — die zwei Grundformen",
+  "frage_subtopic": null,
+  "frage_id": "70584139-37fc-4b43-aa07-e6d1faa0e0c3",
+  "etikett": "+",
+  "grund": "Erörterungsthema Bürgerjahr — Aufsatz-Grundform",
+  "fk2_score": 7
+ },
+ {
+  "sub": "geo-global-01",
+  "block": 0,
+  "term": "Anthropogener Klimawandel und Ozonproblem — Ursachen, Folgen für die Schweiz und Massnahmen",
+  "frage_subtopic": "geo-verkehr-03",
+  "frage_id": "76e6b2c4-0a23-49eb-ae19-168427fdbcfb",
+  "etikett": "-",
+  "grund": "Wasserkraftreserve/Strommangel; Klimawandel nur ein Nebensatz",
+  "fk2_score": 7.43
+ },
+ {
+  "sub": "gesch-d-01",
+  "block": 0,
+  "term": "Imperialismus — Triebkräfte, Ziele, Strategien und Erfolge der Kolonialmächte im Vergleich",
+  "frage_subtopic": null,
+  "frage_id": "e10c6b9b-e8d6-44d4-9977-3b284b781f7c",
+  "etikett": "+",
+  "grund": "Rhodes-Quelle zum Imperialismus",
+  "fk2_score": 5.47
+ },
+ {
+  "sub": "math-func-11",
+  "block": 0,
+  "term": "verschobene, gestreckte und gespiegelte Exponentialfunktionen f(x) = a·b^(x−d) + c: Asymptote, Achsenabschnitt, Nullstelle, Skizze",
+  "frage_subtopic": "math-ana-08",
+  "frage_id": "ff706482-68ea-41c8-ae24-d98240e30fd3",
+  "etikett": "-",
+  "grund": "Kurvendiskussion 20(x−1)e^(−2x) — keine Transformationen",
+  "fk2_score": 3.58
+ },
+ {
+  "sub": "math-geo-06",
+  "block": 0,
+  "term": "Pythagoras anwenden — Abstand zweier Punkte in der Ebene und im Raum, Flächen- und Raumdiagonale, rechten Winkel mit der Umkehrung nachweisen, Punkte auf einer Achse mit Bedingung und Sehne im Kreis",
+  "frage_subtopic": "math-alg-10",
+  "frage_id": "7a3ace5d-b9b6-400d-92d5-6bab38e074c8",
+  "etikett": "-",
+  "grund": "Ableiten, Ebenen, Schnittgerade — kein Pythagoras",
+  "fk2_score": 1.35
+ },
+ {
+  "sub": "math-stoch-01",
+  "block": 1,
+  "term": "Lagemasse: arithmetisches Mittel, Median und Modus — aus der Urliste, aus der Häufigkeitstabelle und ihre Interpretation (Ausreisser, robust)",
+  "frage_subtopic": "math-stoch-04",
+  "frage_id": "9a7cf12f-12b6-498e-9083-ce91c91dc6dc",
+  "etikett": "~",
+  "grund": "Binomial-Wahrscheinlichkeiten; ein Teil «Mittelwert, Median und Modus»",
+  "fk2_score": 3.04
+ },
+ {
+  "sub": "math-stoch-04",
+  "block": 1,
+  "term": "Laplace-Experiment und Laplace-Wahrscheinlichkeit: P(A) = Anzahl günstiger Fälle : Anzahl möglicher Fälle",
+  "frage_subtopic": "math-stoch-08",
+  "frage_id": "05f66c0b-8b02-43e4-9748-436f1854890d",
+  "etikett": "~",
+  "grund": "Folgen + Münzwurf-Spiel (Laplace nur als Teil)",
+  "fk2_score": 3.71
+ },
+ {
+  "sub": "vert-ar-14",
+  "block": 0,
+  "term": "Das Obligationenrecht — Vertrag, Kaufvertrag und Mietvertrag",
+  "frage_subtopic": "wirt-law-02",
+  "frage_id": "6f85de21-fcd1-4cd5-80ec-59ba959a6b2b",
+  "etikett": "+",
+  "grund": "BGE Kaufvertrag — Obligationenrecht",
+  "fk2_score": 6.55
+ },
+ {
+  "sub": "wirt-buch-02",
+  "block": 1,
+  "term": "Die Kalkulation — Gemeinkostenzuschläge, Gesamt- und Nachkalkulation, Zuschlagskalkulation, Kostenträgerrechnung",
+  "frage_subtopic": null,
+  "frage_id": "8f6a7b14-531f-45d9-8fb2-3a5e0a334dfd",
+  "etikett": "+",
+  "grund": "Betriebsabrechnungsbogen — Gemeinkostenzuschläge",
+  "fk2_score": 11.38
+ }
+]

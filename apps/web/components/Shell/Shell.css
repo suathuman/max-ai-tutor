@@ -1,0 +1,88 @@
+/* MAX — Shell (MAX-DESIGN.md §6.7) */
+
+.viewport {
+  min-height: 100dvh;
+  background: var(--ground);
+  display: grid;
+  place-items: center;
+}
+
+.frame {
+  /* Kullanıcı kararı (2026-07-30): masaüstünde de tam ekran, cihaz çerçevesi
+     yok. MAX-DESIGN.md §6.7.2'nin telefon-çerçevesi önerisi kasıtlı olarak
+     uygulanmadı — chrome/stage/dock ızgarası (§6.7.3) ve boşluk tavanı
+     (§6.7.4) korunuyor, sadece dış çerçeve/backdrop kaldırıldı. */
+  width: 100%;
+  height: 100dvh;
+  background: var(--ground);
+  overflow: hidden;
+  isolation: isolate;
+}
+
+.shell {
+  height: 100%;
+  display: grid;
+  grid-template-rows: auto minmax(0, 1fr) auto;
+  grid-template-areas: 'chrome' 'stage' 'dock';
+  overflow: hidden; /* the shell itself never scrolls */
+}
+
+/* ── CHROME: contextual label + secondary action. Fixed. ──────────── */
+.chrome {
+  grid-area: chrome;
+  min-height: var(--chrome-h);
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  padding-inline: var(--gutter);
+  padding-top: env(safe-area-inset-top);
+  /* No border — chrome connects to content with space, not a line
+     (a line here reads as a document header, §6.7.3). */
+}
+
+/* ── STAGE: the one scrolling region ───────────────────────────────── */
+.stage {
+  grid-area: stage;
+  overflow-y: auto;
+  overscroll-behavior: contain; /* scroll doesn't leak to the shell */
+  padding-inline: var(--gutter);
+  scrollbar-width: none;
+}
+.stage::-webkit-scrollbar { display: none; }
+
+/* Content anchored at the bottom (home screen) vs. flowing from the
+   top (reports, settings) — never space-between (§6.7.4). */
+.stage--anchored {
+  display: grid;
+  align-content: end;
+  gap: var(--s-12);
+  padding-bottom: var(--s-12);
+}
+.stage--flow {
+  display: grid;
+  align-content: start;
+  gap: var(--s-12);
+  padding-block: var(--s-8) var(--s-16);
+}
+
+/* ── DOCK: primary action. Fixed, always thumb-reachable. ──────────── */
+.dock {
+  grid-area: dock;
+  display: grid;
+  gap: var(--s-6);
+  padding: var(--s-8) var(--gutter);
+  padding-bottom: max(var(--s-8), env(safe-area-inset-bottom));
+}
+.dock > :focus-visible { outline-offset: -2px; }
+
+/* ── Document-artifact cleanup (§6.7.6) ────────────────────────────── */
+.shell { user-select: none; -webkit-user-select: none; }
+.selectable, .transcript, .report-body { user-select: text; -webkit-user-select: text; }
+.shell { -webkit-tap-highlight-color: transparent; }
+.shell canvas { -webkit-touch-callout: none; }
+
+/* ── Physical 0.5px hairline on retina (§6.8.1) ─────────────────────── */
+.hairline-t { border-top: 1px solid var(--hairline); }
+@media (min-resolution: 2dppx) {
+  .hairline-t { border-top-width: 0.5px; }
+}

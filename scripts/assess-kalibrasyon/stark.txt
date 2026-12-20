@@ -1,0 +1,10 @@
+Max: Guten Tag. Unser Thema ist Element und Isotope. Erklären Sie bitte, was ein Element ausmacht und was Isotope sind.
+Suat: Ein Element ist durch die Anzahl der Protonen im Kern definiert, also durch die Ordnungszahl. Alle Atome mit sechs Protonen sind Kohlenstoff. Isotope sind Atome desselben Elements, die gleich viele Protonen, aber unterschiedlich viele Neutronen haben. Deshalb haben sie eine unterschiedliche Massenzahl, zum Beispiel Kohlenstoff-12 und Kohlenstoff-14.
+Max: Mhm. Warum verhalten sich Isotope chemisch praktisch gleich?
+Suat: Das chemische Verhalten hängt von der Elektronenhülle ab, vor allem von den Valenzelektronen. Ein neutrales Atom hat so viele Elektronen wie Protonen. Da Isotope die gleiche Protonenzahl haben, haben sie auch die gleiche Elektronenhülle und reagieren deshalb gleich. Nur physikalische Eigenschaften wie die Masse oder die Stabilität des Kerns unterscheiden sich.
+Max: Im Periodensystem steht für Chlor die Atommasse 35,45 u. Wie kommt dieser Wert zustande?
+Suat: Chlor kommt in der Natur als Gemisch aus Chlor-35 und Chlor-37 vor. Die Atommasse ist der gewichtete Mittelwert. Weil 35,45 näher bei 35 liegt, ist Chlor-35 häufiger, ungefähr drei Viertel. Wenn ich rechne: 0,75 mal 35 plus 0,25 mal 37 ergibt 35,5, das passt ungefähr.
+Max: Mhm. Wo spielt der Unterschied zwischen Isotopen praktisch eine Rolle?
+Suat: Zum Beispiel bei der Radiokarbonmethode. Kohlenstoff-14 ist instabil und zerfällt mit einer Halbwertszeit von etwa 5700 Jahren. Lebewesen nehmen ihn auf, nach dem Tod nimmt der Anteil ab. Aus dem verbleibenden Anteil kann man das Alter bestimmen. Hier nutzt man also gerade den Unterschied im Kern, nicht in der Chemie.
+Max: Mhm. Und was unterscheidet ein Isotop von einem Ion?
+Suat: Bei einem Isotop ändert sich die Neutronenzahl im Kern, die Ladung bleibt neutral. Bei einem Ion ändert sich die Elektronenzahl in der Hülle, dadurch ist das Teilchen geladen. Kurz gesagt: Kern verändert heisst Isotop, Hülle verändert heisst Ion.

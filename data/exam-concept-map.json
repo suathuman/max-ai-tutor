@@ -1,0 +1,38 @@
+{
+  "_hakkinda": [
+    "Bir konu dosyası (data/konu-pdf/<konuId>.json) BİRDEN ÇOK alt konuyu",
+    "kapsadığında, her kavramın hangi alt konuya ait olduğu burada yazılı.",
+    "Kullanıcı kararı (2026-09-07): matematik PDF'leri bundan sonra kategori",
+    "başına gelecek — 95 alt konu 54 dosyaya sığacak — yani bu kalıcı bir katman.",
+    "",
+    "exam-sync ÖNCE burayı okur. Burada yoksa kavramın terimDe'si ile alt konu",
+    "başlığını karşılaştırıp SADECE tek ve açık eşleşme varsa otomatik bağlar.",
+    "Belirsiz ya da eşleşmeyen kavram SESSİZCE ATLANMAZ: yüksek sesle bildirilir",
+    "ve buraya yazılana kadar aktarılmaz (§8.8 — uydurma veri yok).",
+    "",
+    "null = bilerek eşlenmedi (bir alt konuya ait değil). Uyarı üretmez."
+  ],
+  "math-p01": {
+    "_not": [
+      "Vorwissen. Dosyanın kendi girişi: bu yedi konu resmî UZH programında",
+      "geçmiyor, SBFI/ETH arşivlerinde ggT/kgV/Teilbarkeit'e soru yok —",
+      "'vorausgesetzt, nicht geprüft'. MAX'ın kendi verisi bunu doğruluyor:",
+      "math-arith-01..10'un resmî program maddesi sıfır (yalnız -11 bağlı).",
+      "Kullanıcı kararı: yoklansın ama düşük öncelikle."
+    ],
+    "kavramlar": {
+      "0": "math-arith-01",
+      "1": "math-arith-02",
+      "2": "math-arith-03",
+      "3": "math-arith-04",
+      "4": "math-arith-05",
+      "5": "math-arith-06",
+      "6": "math-arith-07",
+      "7": null
+    },
+    "_elleEslenenler": {
+      "4": "'Potenzgesetze' → 'Potenzen': başlık kavram teriminin içinde geçmiyor, otomatik eşleşme kurulmadı. Elle bağlandı.",
+      "7": "'Rechenreihenfolge und typische Fehlerquellen' hiçbir alt konuya karşılık gelmiyor — bilerek boş."
+    }
+  }
+}

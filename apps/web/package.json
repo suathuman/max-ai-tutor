@@ -1,0 +1,33 @@
+{
+  "name": "@max/web",
+  "version": "0.0.0",
+  "private": true,
+  "scripts": {
+    "dev": "next dev",
+    "build": "next build",
+    "start": "next start",
+    "lint": "next lint",
+    "typecheck": "tsc --noEmit",
+    "typecheck:edge": "sh -c 'F=\"supabase/functions/*/index.ts supabase/functions/_shared/*.ts\"; if command -v deno >/dev/null 2>&1; then deno check $F; else npx --yes deno@2 check $F; fi'"
+  },
+  "dependencies": {
+    "@aws-sdk/client-s3": "^3.716.0",
+    "@aws-sdk/s3-request-presigner": "^3.716.0",
+    "@max/core": "workspace:*",
+    "@max/db": "workspace:*",
+    "@max/i18n": "workspace:*",
+    "@max/voice": "workspace:*",
+    "@max/prompts": "workspace:*",
+    "@supabase/supabase-js": "^2.47.10",
+    "drizzle-orm": "^0.36.4",
+    "next": "^15.1.0",
+    "react": "^19.0.0",
+    "react-dom": "^19.0.0"
+  },
+  "devDependencies": {
+    "@types/node": "^22.10.0",
+    "@types/react": "^19.0.0",
+    "@types/react-dom": "^19.0.0",
+    "typescript": "^5.7.0"
+  }
+}

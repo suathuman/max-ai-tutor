@@ -1,0 +1,74 @@
+# Kullanıcı isteği (2026-09-06): "edge function'lar için de typecheck ekle"
+# → "github action'a da bağla".
+#
+# ⚠ Bu workflow, repo'ya bağlı bir GitHub uzak deposu (remote) olmadan
+# ÇALIŞMAZ — bu turda repo'nun hiç remote'u yoktu (`git remote -v` boş),
+# tıpkı db-backup.yml'de not edildiği gibi. Dosya hazır ama GERÇEK BİR
+# ÇALIŞMAYLA DOĞRULANMADI. Remote eklenip push edildikten sonra Actions
+# sekmesinden ilk koşuyu kontrol et.
+#
+# Neden var: Edge Function'lar Deno'da çalışıyor ve turbo'nun paket-başı
+# typecheck'ine dahil değildi. Bu boşluk gerçek hataları gizledi —
+# session-start'ta aynı alanın iki kez yazılması (TS1117) ve
+# analyze-session/transcribe-measure'da toplam 11 tip hatası günlerce
+# fark edilmedi. Yerelde `pnpm typecheck` artık ikisini de koşuyor; bu
+# workflow aynı şeyi push/PR'da otomatik yapıyor.
+#
+# `pnpm lint` BİLEREK DIŞARIDA: `next lint` bu projede hiç yapılandırılmamış,
+# etkileşimli soru sorup çıkıyor ve CI'da ilk günden kırmızı olurdu. ESLint
+# kurulunca buraya eklenebilir.
+name: Typecheck
+
+on:
+  push:
+    branches: [main]
+  pull_request:
+  workflow_dispatch:
+
+jobs:
+  typecheck:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+
+      - uses: pnpm/action-setup@v4
+        with:
+          version: 9.15.9
+
+      - uses: actions/setup-node@v4
+        with:
+          node-version: 22
+          cache: pnpm
+
+      # typecheck:edge yerelde npx ile Deno indiriyor; CI'da deno PATH'te
+      # olunca o dala hiç girmiyor (bkz. package.json'daki koşullu script).
+      - uses: denoland/setup-deno@v2
+        with:
+          deno-version: v2.x
+
+      - run: pnpm install --frozen-lockfile
+
+      # Workspace paketleri (turbo) — apps/web, packages/*
+      - name: Typecheck packages
+        run: pnpm typecheck:packages
+
+      # Supabase Edge Functions (Deno) — giriş noktaları + _shared
+      - name: Typecheck edge functions
+        run: pnpm typecheck:edge
+
+      # Prompt .md dosyaları ile Deno'daki kopyaları sapmasın. Script bunun
+      # için yazılmış ("pre-commit/CI için", bkz. scripts/sync-prompts.ts).
+      - name: Prompts in sync
+        run: pnpm sync-prompts:check
+
+      # § 19 geçme kuralı iki yerde çalışıyor (web + Edge). Deno kopyası
+      # packages/core'daki tek kaynaktan üretiliyor; elle düzenlenirse iki
+      # ekran "geçer/kalır" konusunda farklı şey söyler.
+      - name: Pass rule mirror in sync
+        run: pnpm sync-pass-rule:check
+
+      # Model cevabın sesli okunmasını yasaklayan kural prompt'ta duruyor mu.
+      # Bu adım DB'ye bağlanmadan yalnız statik katmanı koşuyor; çalışma
+      # zamanı ölçümü için `pnpm exam:leak-check` (env gerekiyor).
+      - name: Model answer rule present
+        run: node -e "const s=require('fs').readFileSync('supabase/functions/_shared/exam-mode.ts','utf8');const need=['MUSTERANTWORT — NUR FÜR DICH','Du liest sie NIE vor','aus seinem Mund, nicht aus deinem','nur für den Lehrteil, nicht für die Prüfung'];const miss=need.filter(n=>!s.includes(n));if(miss.length){console.error('Eksik kural cümleleri:',miss);process.exit(1)}console.log('✓ kural yerinde')"

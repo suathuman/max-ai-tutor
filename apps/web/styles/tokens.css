@@ -1,0 +1,188 @@
+/* ============================================================
+   MAX — design tokens
+   One face, one hue family: PAPIER, on every screen including /call.
+   Kullanıcı kararı (2026-07-30): MAX-DESIGN.md/PAPIER.md'nin önerdiği
+   "Espresso" koyu yüz (/call'a özel) kaldırıldı — kullanıcı konuşma
+   ekranının da ana ekranla aynı açık/sıcak paletle görünmesini istedi.
+   `data-surface='call'` attribute'u hâlâ set ediliyor (globals.css'teki
+   stage dikey-ortalama kuralı için, bkz. Shell.tsx) ama artık hiçbir
+   renk değiştirmiyor.
+   Never hardcode a hex outside this file.
+   Source: tasarim/PAPIER.md (supersedes MAX-DESIGN.md §6.1).
+   ============================================================ */
+
+:root {
+  /* ── PAPIER ───────────────────────────────────────────────── */
+  --backdrop:        #E4DFD4;
+  --ground:          #EFEAE0;
+  --surface:         #F6F2EA;
+  --surface-raised:  #FBF8F2;   /* lighter than ground → reads as raised */
+  --hairline:        #D2CCBE;
+
+  --ink:             #1E1C18;   /* 14.19:1 */
+  /* Kullanıcı kararı (2026-07-30): #6A6459 (4.89:1) yerine daha koyu —
+     okunabilirlik için, PAPIER.md'nin kendi eşiğinin üstünde kalıyor. */
+  --ink-muted:       #565045;   /*  ~6.3:1 */
+  --ink-faint:       #A39C8E;   /*  2.27:1 — STRUCTURAL ONLY, never text */
+
+  /* Fill / stroke only. Never a text colour. See PAPIER.md §1 problem 2. */
+  --max:             #694517;   /*  7.11:1 · greyscale  78 */
+  --you:             #3C8C95;   /*  3.26:1 · greyscale 128 */
+  --max-dim:         #A08A63;
+  --you-dim:         #8FB2B6;
+
+  --sever:           #96331F;   /*  6.28:1 — frame/icon, label stays --ink */
+  --selection:       #CFE3E4;   /* --ink on this = 12.77:1 */
+
+  /* §2.2 Bildschirm ruhen (MAX-GELISTIRME.md) — bir palet DEĞİL, tek amaçlı
+     tek renkli bir örtü. Papier'i kısmak fizik olarak imkansız (kontrast
+     çöküyor, bkz. plan §2.2 ölçüm tablosu) — bunun yerine kullanıcı
+     tetiklemeli, tam-siyah bir "dinlenme" katmanı. */
+  --rest-ground:     #0A0908;   /* Papier'in ~%0.3'ü ışık yayar */
+  --rest-ink:        #8A8177;   /* --rest-ground üzerinde 5.20:1 */
+
+  /* Trace opacity — differs per face, see PAPIER.md §4.3 */
+  --ghost-opacity:   0.32;
+  --stack-opacity:   1;
+
+  color-scheme: light;
+
+  /* ── type / space / motion — unchanged ──────────────────── */
+  --font-sans: var(--font-display), -apple-system, BlinkMacSystemFont,
+               'Segoe UI', sans-serif;
+  --font-mono: var(--font-data), ui-monospace, 'SF Mono', Menlo, monospace;
+
+  /* Kullanıcı kararı (2026-07-30, ikinci tur — "3x daha büyüt"): tam 3x
+     yerine ölçülü ama belirgin bir sıçrama (metin, dock'un boy kısıtına
+     takılmadan hâlâ paragraf olarak sarmalanabilsin diye). */
+  --t-display: 3.25rem;  --t-title: 2.125rem;  --t-body: 1.625rem;
+  --t-label: 1.25rem;    --t-micro: 1rem;
+  --lh-tight: 1.10;      --lh-snug: 1.35;    --lh-normal: 1.55;
+  --track-label: 0.06em; --track-tight: -0.02em;
+
+  --s-1: 0.25rem; --s-2: 0.5rem; --s-3: 0.75rem; --s-4: 1rem;
+  --s-6: 1.5rem;  --s-8: 2rem;   --s-12: 3rem;   --s-16: 4rem;
+
+  --r-1: 1px; --r-2: 2px; --r-3: 4px;
+
+  --ease: cubic-bezier(0.22, 1, 0.36, 1);
+  --ease-in: cubic-bezier(0.4, 0, 1, 1);
+  --d-instant: 90ms; --d-fast: 180ms; --d-base: 240ms;
+  --d-slow: 320ms;   --d-signature: 380ms;
+
+  --backdrop-frame: #E4DFD4;
+  --frame-w: 402px; --frame-h: 874px; --frame-r: 40px;
+  /* Kullanıcı kararı (2026-07-30): daha ferah kenar boşlukları. */
+  --chrome-h: 76px; --gutter: var(--s-8);
+}
+
+*, *::before, *::after { box-sizing: border-box; }
+
+html {
+  background: var(--backdrop);
+  -webkit-text-size-adjust: 100%;
+  overflow-wrap: break-word;
+}
+
+/* Pull-to-refresh / rubber-band off — an app, not a browser tab. */
+html, body { overscroll-behavior: none; }
+
+body {
+  margin: 0;
+  background: var(--backdrop);
+  color: var(--ink);
+  font-family: var(--font-sans);
+  font-size: var(--t-body);
+  line-height: var(--lh-normal);
+  text-rendering: optimizeLegibility;
+  /* NO -webkit-font-smoothing here. See PAPIER.md §4.1 — it thins
+     dark-on-light text on macOS. Every screen is now dark-on-light
+     (Espresso removed, see file header), so this stays off everywhere. */
+}
+
+/* German typography (MAX-DESIGN.md §7.2) — long compounds
+   (Vorstellungsgespräch, Standortbestimmung) overflow at 402px without this. */
+[lang='de'], [lang^='de-'] {
+  hyphens: auto;
+  -webkit-hyphens: auto;
+}
+.label { hyphens: manual; } /* labels prefer abbreviation over hyphenation */
+
+.mono, [data-numeric] {
+  font-family: var(--font-mono);
+  font-variant-numeric: tabular-nums;
+  font-feature-settings: 'tnum' 1;
+}
+
+.label {
+  font-family: var(--font-mono);
+  font-size: var(--t-label);
+  letter-spacing: var(--track-label);
+  color: var(--ink-muted);
+}
+.label:lang(de), .label:lang(en) { text-transform: uppercase; }
+/* Turkish is deliberately NOT uppercased: CSS uppercases i → I, but
+   Turkish requires i → İ (MAX-DESIGN.md §7.3). */
+.label:lang(tr) { text-transform: none; letter-spacing: 0.04em; }
+
+.micro {
+  font-family: var(--font-mono);
+  font-size: var(--t-micro);
+  letter-spacing: var(--track-label);
+  color: var(--ink-muted);
+}
+
+::selection { background: var(--selection); color: var(--ink); }
+::-moz-selection { background: var(--selection); color: var(--ink); }
+:root { caret-color: var(--you); }
+::placeholder { color: var(--ink-muted); opacity: 1; }
+
+/* Visible keyboard focus. --sever, not --you: on Papier --you is 3.26:1
+   against ground, borderline for a focus ring and reads pale on paper. */
+:where(a, button, [role='button'], input, select, textarea,
+       [tabindex]:not([tabindex='-1'])):focus-visible {
+  outline: 2px solid var(--sever);
+  outline-offset: 2px;
+  border-radius: var(--r-2);
+}
+:focus:not(:focus-visible) { outline: none; }
+
+.sr-only {
+  position: absolute; width: 1px; height: 1px;
+  padding: 0; margin: -1px; overflow: hidden;
+  clip-path: inset(50%); white-space: nowrap; border: 0;
+}
+
+.safe-b { padding-bottom: max(var(--s-6), env(safe-area-inset-bottom)); }
+.safe-t { padding-top: max(var(--s-4), env(safe-area-inset-top)); }
+.safe-x {
+  padding-left: max(var(--s-4), env(safe-area-inset-left));
+  padding-right: max(var(--s-4), env(safe-area-inset-right));
+}
+
+/* Physical 1px hairline — on light grounds a 2-device-pixel line reads
+   noticeably heavier than on dark. Matters more here than on a dark theme. */
+.hairline-t { border-top: 1px solid var(--hairline); }
+@media (min-resolution: 2dppx) { .hairline-t { border-top-width: 0.5px; } }
+
+@media (prefers-reduced-motion: reduce) {
+  :root {
+    --d-instant: 0ms; --d-fast: 0ms; --d-base: 0ms;
+    --d-slow: 0ms; --d-signature: 0ms;
+  }
+  *, *::before, *::after {
+    animation-duration: 0.01ms !important;
+    animation-iteration-count: 1 !important;
+    transition-duration: 0.01ms !important;
+    scroll-behavior: auto !important;
+  }
+}
+
+@media (prefers-contrast: more) {
+  :root { --ink-muted: #514C43; --hairline: #B8B1A1; }
+}
+
+@media (forced-colors: active) {
+  :root { --hairline: CanvasText; }
+  .sb__fill, .sb__band { forced-color-adjust: none; }
+}

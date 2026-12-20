@@ -1,0 +1,43 @@
+/* MAX — Button (MAX-DESIGN.md §9.1) */
+
+/* Kullanıcı kararı (2026-07-30, ikinci tur): butonlar büyütüldü
+   (48px→66px→110px). */
+.btn {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  height: 110px;
+  padding-inline: var(--s-12);
+  border-radius: var(--r-3);
+  font-family: var(--font-sans);
+  font-weight: 500;
+  font-size: var(--t-body);
+  text-decoration: none;
+  cursor: pointer;
+  transition: transform var(--d-instant) var(--ease), background var(--d-fast) var(--ease);
+  border: 0;
+  background: transparent;
+  color: var(--ink);
+}
+.btn:active { transform: scale(0.98); }
+.btn:disabled { opacity: 0.4; cursor: not-allowed; pointer-events: none; }
+
+.btn--primary {
+  background: var(--surface-raised);
+  border: 1px solid var(--hairline);
+}
+@media (hover: hover) and (pointer: fine) {
+  .btn--primary:hover { background: color-mix(in oklab, var(--surface-raised) 88%, var(--ink)); }
+}
+
+.btn--quiet {
+  color: var(--ink-muted);
+}
+@media (hover: hover) and (pointer: fine) {
+  .btn--quiet:hover { color: var(--ink); }
+}
+
+.btn--destructive {
+  border: 1px solid var(--sever);
+  color: var(--ink); /* --sever metin olarak kullanılmaz, 3.84:1 (§6.1.1) */
+}

@@ -1,0 +1,56 @@
+/* MAX — SegmentedControl (MAX-DESIGN.md §9.3) */
+
+.seg {
+  display: grid;
+  grid-auto-flow: column;
+  grid-auto-columns: minmax(0, 1fr);
+  min-height: 88px;
+  border: 1px solid var(--hairline);
+  border-radius: var(--r-2);
+  overflow: hidden;
+}
+
+.seg__item {
+  position: relative;
+  display: grid;
+  place-items: center;
+  min-width: 0;
+  background: transparent;
+  border: 0;
+  border-inline-start: 1px solid var(--hairline);
+  font-family: var(--font-mono);
+  font-size: var(--t-label);
+  letter-spacing: var(--track-label);
+  text-transform: uppercase;
+  color: var(--ink-muted);
+  cursor: pointer;
+  padding-block: 10px;
+  padding-inline: var(--s-2);
+  line-height: 1.35;
+  text-align: center;
+  overflow-wrap: break-word;
+}
+.seg__item:first-child { border-inline-start: 0; }
+
+/* Kullanıcı bildirdi (2026-07-31): eski hal (yalnız ince metin rengi
+   farkı) hangisinin seçili olduğunu anlamaya yetmiyordu — dolgu + kalın
+   renkli çizgi eklendi, kaçırılamayacak kadar belirgin olsun diye. */
+.seg__item[aria-selected='true'] {
+  color: var(--ink);
+  background: var(--selection);
+  font-weight: 500;
+}
+
+.seg__item[aria-selected='true']::after {
+  content: '';
+  position: absolute;
+  inset-inline: 0;
+  bottom: 0;
+  height: 3px;
+  background: var(--you);
+}
+
+.seg__item[aria-disabled='true'] {
+  color: var(--ink-muted);
+  opacity: 0.55;
+}

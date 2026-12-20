@@ -1,0 +1,23 @@
+FALLSIMULATION: Prüfungssimulation 2 — Werkschliessung in einer Monostrukturgemeinde: Strukturwandel und Beschäftigung
+SACHVERHALT (er hört/liest ihn zuerst):
+Die Talgemeinde Bergau ist ein erfundenes Fallbeispiel; sämtliche Zahlen gehören zu dieser Aufgabenstellung und sind keine amtliche Statistik. Von den rund 4000 Erwerbstätigen der Gemeinde arbeiten 1600 im zweiten Sektor, die meisten davon in einer einzigen Maschinenfabrik. Diese verlegt die Montage ins Ausland und streicht 400 Stellen. Die Betroffenen sind im Durchschnitt 48 Jahre alt und üben seit zwei Jahrzehnten denselben Beruf aus; viele von ihnen besitzen keinen Abschluss ausserhalb des Maschinenbaus. Im selben Jahr wächst die Volkswirtschaft des Landes real um 1 Prozent, die Zahl der Beschäftigten bleibt aber unverändert. Der Gemeinderat prüft zwei Vorschläge: Der erste will die Fabrik mit einem jährlichen Beitrag am Ort halten, der zweite will denselben Betrag in ein Umschulungsprogramm und in die Erschliessung eines Gewerbegebiets für Dienstleistungsbetriebe stecken. Die Handelskammer weist darauf hin, dass in der Nachbarregion Stellen in Pflege und Informatik offen sind, die Fahrt dorthin aber eine Stunde dauert.
+  TR: Bergau dağ belediyesi kurgusal bir vaka örneğidir; bütün sayılar bu soru metnine aittir, resmî istatistik değildir. Belediyenin yaklaşık 4000 çalışanından 1600'ü ikincil sektörde, çoğu tek bir makine fabrikasında çalışıyor. Fabrika montajı yurt dışına taşıyor ve 400 işi kaldırıyor. Etkilenenlerin yaş ortalaması 48; yirmi yıldır aynı mesleği yapıyorlar ve çoğunun makine sektörü dışında bir diploması yok. Aynı yıl ülke ekonomisi reel olarak %1 büyüyor, ama çalışan sayısı değişmiyor. Belediye meclisi iki öneriyi tartışıyor: birincisi yıllık bir destekle fabrikayı yerinde tutmak, ikincisi aynı parayı bir yeniden eğitim programına ve hizmet işletmeleri için bir sanayi-hizmet alanının altyapısına yatırmak. Ticaret odası, komşu bölgede bakım ve bilişim alanında açık işler olduğunu, ancak yolun bir saat sürdüğünü hatırlatıyor.
+VORBEREITUNG: 4 Minuten
+ZEITPLAN (TR):
+- 4 min: Metni iki kez oku. Yapıyı çıkar: 1600/4000 ikincil sektör = tek sektöre bağımlılık; 400 iş; yaş 48; büyüme %1, istihdam sabit; iki öneri; komşu bölge 1 saat uzakta.
+- 5 min: Devreye giren maddeleri işaretle: iktisadi yapı ve yapısal dönüşüm, büyüme–istihdam eşiği, işgücü ve beşerî sermaye. Her biri için açılış tanımını içinden geçir.
+- 5 min: Karar noktasını ve ölçütünü yaz: açığa çıkan nitelikler makul sürede ve ulaşılabilir uzaklıkta yeniden aranıyor mu? Cevap hayır ise müdahale meşru — ama parayı yapıya değil insana yönlendiren öneriye. Metinden kanıtları altına dizi (tek sektör, yaş, tek diploma, 1 saat yol).
+- 4 min: İskeleti 5-6 maddeye dök; açılış cümlesini ve kapanış kararını kelime kelime hazırla. Kapanışta hangi koşulda kararın değişeceğini de bir cümleyle ekle.
+- 2 min: Yüksek sesle prova: ilk 60 saniye ve son karar cümlesi. Jüri «neye göre?» diye sorarsa vereceğin tek cümlelik ölçütü ayrıca tekrarla.
+FRAGEN (der Reihe nach):
+1. (beschreiben) Beschreiben Sie die Wirtschaftsstruktur der Gemeinde Bergau und ordnen Sie den geschilderten Vorgang einer Art des Strukturwandels zu.
+  TR: Bergau belediyesinin iktisadi yapısını tarif edin ve anlatılan olayı hangi tür yapısal dönüşüme ait olduğunu söyleyerek sınıflandırın.
+2. (erklaeren) Erklären Sie mit Hilfe der Beschäftigungsschwelle, warum das Wachstum von 1 Prozent im Beispieljahr keine zusätzlichen Stellen geschaffen hat.
+  TR: İstihdam eşiği kavramıyla, örnek yıldaki %1 büyümenin neden yeni iş yaratmadığını açıklayın.
+3. (erklaeren) Erklären Sie, welche Art von Arbeitslosigkeit in Bergau entsteht und woran Sie sie von der konjunkturellen unterscheiden.
+  TR: Bergau'da hangi tür işsizliğin doğduğunu ve bunu konjonktürel işsizlikten neye bakarak ayırdığınızı açıklayın.
+4. (beurteilen) Beurteilen Sie die beiden Vorschläge des Gemeinderats und nennen Sie das Kriterium, nach dem Sie sich entscheiden.
+  TR: Belediye meclisinin iki önerisini değerlendirin ve kararınızı hangi ölçüte dayandırdığınızı söyleyin.
+5. (beurteilen) Beurteilen Sie, ob die offenen Stellen in der Nachbarregion das Problem der Betroffenen lösen; begründen Sie mit deren Mobilität und Humankapital.
+  TR: Komşu bölgedeki açık işlerin, etkilenen kişilerin sorununu çözüp çözmediğini değerlendirin; gerekçenizi onların hareketliliği ve beşerî sermayesi üzerinden kurun.
+VERBUNDENE THEMEN: Wirtschaftsstruktur und Strukturwandel — die drei Sektoren und die Beschäftigung · Wirtschaftswachstum und Beschäftigung — Beschäftigungsschwelle und Okunsches Gesetz · Die Arbeit als Produktionsfaktor — Erwerbspersonen, Erwerbsquote und Humankapital

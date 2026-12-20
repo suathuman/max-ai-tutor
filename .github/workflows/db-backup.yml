@@ -1,0 +1,50 @@
+# SPRINT-A-B.md §A7 (2026-08-03). ⚠ Bu workflow, repo'ya bağlı bir GitHub
+# uzak deposu (remote) olmadan ÇALIŞMAZ — bu turda repo'nun hiç remote'u
+# yoktu (`git remote -v` boş), bu yüzden bu dosya hazır ama DOĞRULANAMADI.
+# Bir GitHub remote eklenip push edildikten SONRA:
+#   1. Repo Settings → Secrets and variables → Actions → New repository secret
+#      SUPABASE_DB_URL = postgresql://postgres.<project-ref>:<şifre>@aws-0-<region>.pooler.supabase.com:5432/postgres
+#      (⚠ bu oturumda bulunan gerçek bulgu: doğrudan bağlantı
+#      db.<ref>.supabase.co:5432 SADECE IPv6 çözümleniyor, GitHub Actions'ın
+#      standart ubuntu-latest runner'ı da bunu çözemeyebilir — SUPAVISOR
+#      POOLER bağlantısını kullan, session modu port 5432.)
+#   2. Actions sekmesinden "Nightly DB backup" → "Run workflow" ile elle
+#      bir kez tetikleyip gerçekten çalıştığını doğrula.
+#   3. İndirilen artifact'ı bu oturumda yapıldığı gibi (bkz. DESIGN-NOTES.md
+#      §0.4) bir kez geri yükleyip doğrula.
+name: Nightly DB backup
+
+on:
+  schedule:
+    - cron: '0 2 * * *' # 02:00 UTC
+  workflow_dispatch:
+
+jobs:
+  backup:
+    runs-on: ubuntu-latest
+    steps:
+      - name: Install postgresql-client
+        run: |
+          sudo apt-get update
+          sudo apt-get install -y postgresql-client-16
+
+      - name: Dump
+        env:
+          PGURL: ${{ secrets.SUPABASE_DB_URL }}
+        run: |
+          STAMP=$(date -u +%Y-%m-%d)
+          pg_dump "$PGURL" --no-owner --no-acl -Fc \
+            -f "max-$STAMP.dump"
+          ls -lh "max-$STAMP.dump"
+          # Boş yedek koruması
+          SIZE=$(stat -c%s "max-$STAMP.dump")
+          if [ "$SIZE" -lt 10000 ]; then
+            echo "Yedek çok küçük, muhtemelen başarısız"; exit 1
+          fi
+
+      - name: Upload
+        uses: actions/upload-artifact@v4
+        with:
+          name: db-backup-${{ github.run_id }}
+          path: max-*.dump
+          retention-days: 14

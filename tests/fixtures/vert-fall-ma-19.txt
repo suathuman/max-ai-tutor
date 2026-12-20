@@ -1,0 +1,44 @@
+FALLSIMULATION: Prüfungssimulation Aufgabe 1 — «Die Skizze von Alpina»: Geht der Kreislauf auf?
+SACHVERHALT (er hört/liest ihn zuerst):
+Die Jury legt Ihnen die Skizze der erfundenen Volkswirtschaft «Alpina» vor. Sie enthält nur Haushalte, Unternehmen und Banken. Auf den Pfeilen stehen die Beträge in Millionen Geldeinheiten pro Jahr: Von den Unternehmen zu den Haushalten fliessen 1200 als Faktoreinkommen. Von den Haushalten zu den Unternehmen fliessen 960 als Konsumausgaben. Von den Haushalten zu den Banken fliessen 240. Von den Banken zu den Unternehmen fliessen 200 als Kredit für Investitionen. Neben der Skizze steht der Satz eines Ratsherrn: «Wenn die Menschen sparen, geht Geld im Kreislauf verloren.» Sie haben 20 Minuten Vorbereitung ohne Hilfsmittel, danach sprechen Sie frei und beantworten Nachfragen der Jury.
+  TR: Jüri size kurgusal «Alpina» ekonomisinin krokisini gösterir. Yalnız hane halkları, işletmeler ve bankalar vardır. Oklar üzerinde yıllık tutarlar (milyon para birimi) yazılıdır: İşletmelerden hane halklarına faktör geliri olarak 1200 akar. Hane halklarından işletmelere tüketim harcaması olarak 960 akar. Hane halklarından bankalara 240 akar. Bankalardan işletmelere yatırım kredisi olarak 200 akar. Krokinin yanında bir meclis üyesinin cümlesi yazılıdır: «İnsanlar tasarruf ederse döngüde para kaybolur.» Yardımcı araç olmadan 20 dakika hazırlanır, sonra serbest konuşur ve jürinin ek sorularını yanıtlarsınız.
+VORBEREITUNG: 20 Minuten
+ZEITPLAN (TR):
+- 4 min: Krokiyi dört oka ayır; her oku mal ya da para akımı olarak işaretle ve ters yönü kontrol et.
+- 5 min: Her kesimde giriş = çıkış denetimini yap: hane halkları 1200 giriş, 960 + 240 çıkış; işletmeler 960 + 200 giriş, 1200 çıkış. Boşluğu bul.
+- 5 min: Boşluğun nedenini ve dengeyi kuran iki yolu yaz (yatırım 240'a çıkar ya da tüketim 1000'e çıkar).
+- 4 min: Meclis üyesinin cümlesini bir ölçütle değerlendir: S = I olduğu sürece tasarruf kayıp değildir.
+- 2 min: Serbest konuşmanın ilk cümlesini ve iskeletini yaz.
+- 4 min: Serbest konuşma (3–5 dakika): iki kutu, dört akım, döngü aksiyomu, boşluk, iki çözüm, hüküm.
+- 5 min: Jürinin ek soruları ve hazırlıksız geçiş sorusu; her cevap bir gerekçe taşısın.
+FRAGEN (der Reihe nach):
+1. (beschreiben) Beschreiben: Ordnen Sie die vier Beträge den Strömen zu und nennen Sie die Gegenrichtung der Güterströme.
+  TR: Tarif edin: Dört tutarı akımlara atayın ve mal akımlarının ters yönünü söyleyin.
+2. (erklaeren) Erklären: Warum geht der Kreislauf nicht auf? Berechnen Sie die Lücke.
+  TR: Açıklayın: Döngü neden kapanmıyor? Boşluğu hesaplayın.
+3. (anwenden) Anwenden: Zeigen Sie zwei Wege, das Gleichgewicht wiederherzustellen.
+  TR: Uygulayın: Dengeyi yeniden kurmanın iki yolunu gösterin.
+4. (beurteilen) Beurteilen: Stimmt die Aussage des Ratsherrn, und genügt das einfache Modell für die Schweiz? Nennen Sie ein Kriterium.
+  TR: Değerlendirin: Meclis üyesinin sözü doğru mu ve basit model İsviçre için yeter mi? Bir ölçüt söyleyin.
+KRITERIEN:
+Zuordnung: Jeder Pfeil ist Güter- oder Geldstrom, die Gegenrichtung ist genannt.
+Kreislaufprüfung: Zufluss und Abfluss je Sektor werden verglichen, die Lücke von 40 wird berechnet.
+Urteil mit Kriterium: Sparen ist kein Verlust, solange es den Investitionen gleicht.
+NACHFRAGEN (danach, mündlich):
+- Wohin verschwinden die fehlenden 40?
+  TR: Eksik 40 nereye gidiyor?
+  Antwort: In der Skizze bleiben sie bei den Banken liegen. Sie fliessen weder in Kredite noch zurück. Im Modell muss der Kreislauf aufgehen, also ist die Skizze unvollständig oder die Banken haben die 40 zurückbehalten.
+  TR: Krokide bankalarda kalıyor. Ne krediye ne geri akıyor. Modelde döngü kapanmalıdır; demek ki kroki eksik ya da bankalar 40'ı alıkoymuş.
+- Was wäre, wenn die Unternehmen nur 150 investieren würden?
+  TR: İşletmeler yalnız 150 yatırım yaparsa ne olurdu?
+  Antwort: Dann wäre die Lücke noch grösser, nämlich 90. Die Unternehmen erhielten 960 plus 150 und zahlten 1200 aus. Die Nachfrage sinkt, die Produktion geht zurück, und das Einkommen fällt.
+  TR: O zaman boşluk daha büyük olurdu, yani 90. İşletmeler 960 artı 150 alır ve 1200 öder. Talep düşer, üretim geriler ve gelir azalır.
+- Wo liegt die Grenze des Modells für die Schweiz?
+  TR: Modelin İsviçre için sınırı nerede?
+  Antwort: Das Modell kennt weder Staat noch Ausland. Die Schweiz hat hohe Exporte und Importe. Darum braucht man für konkrete Fragen den erweiterten Kreislauf mit Sickerverlusten und Zuflüssen.
+  TR: Model ne devleti ne dış dünyayı tanır. İsviçre'nin ihracatı ve ithalatı yüksektir. Bu yüzden somut sorularda sızıntılı ve girişli genişletilmiş döngü gerekir.
+- Übergangsfrage (Grundlagen, ohne Vorbereitung): Wie entsteht der Preis auf dem Gütermarkt?
+  TR: Geçiş sorusu (Grundlagen, hazırlıksız): Mal piyasasında fiyat nasıl oluşur?
+  Antwort: Auf dem Gütermarkt treffen Angebot und Nachfrage zusammen. Der Preis stellt sich dort ein, wo die angebotene Menge gleich der nachgefragten Menge ist. Das ist der Gleichgewichtspreis.
+  TR: Mal piyasasında arz ve talep buluşur. Fiyat, arz edilen miktarın talep edilen miktara eşit olduğu yerde oluşur. Buna denge fiyatı denir.
+VERBUNDENE THEMEN: Der einfache Wirtschaftskreislauf — Haushalte, Unternehmen, Güterstrom und Geldstrom

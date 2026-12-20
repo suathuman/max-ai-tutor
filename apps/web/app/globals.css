@@ -1,0 +1,1058 @@
+/* Base reset. Colors/typography live in styles/tokens.css (imported after
+   this file in app/layout.tsx) — this file only holds page-specific layout
+   classes that aren't part of the shared component library. */
+* {
+  box-sizing: border-box;
+}
+
+html,
+body {
+  height: 100%;
+  margin: 0;
+  padding: 0;
+}
+
+/* ============================================================
+   /about — MAX-GELISTIRME.md §5.10.
+   ============================================================ */
+.about {
+  min-height: 100dvh;
+  padding: var(--s-6) var(--gutter);
+  display: grid;
+  align-content: start;
+  gap: var(--s-8);
+}
+.about__body {
+  display: grid;
+  gap: var(--s-1);
+  font-size: var(--t-micro);
+  color: var(--ink-muted);
+  text-align: left;
+}
+.about__title { color: var(--ink); font-size: var(--t-label); }
+.about__gap { margin-top: var(--s-4); }
+
+/* ============================================================
+   / Ana ekran — MAX-DESIGN.md §10.2, piksel kesin spec.
+   ============================================================ */
+
+.home__chrome-label {
+  color: var(--ink-muted);
+}
+
+.home__chrome-actions {
+  display: flex;
+  align-items: center;
+  gap: var(--s-4);
+}
+
+/* §7.6 "Gün içi kurtarma" — basılı tut, konuş, bırak. Tek adım, onay yok. */
+.daynote-btn {
+  background: none;
+  border: 0;
+  cursor: pointer;
+  padding: 0;
+  color: var(--ink-muted);
+  min-height: 44px;
+  -webkit-user-select: none;
+  user-select: none;
+  touch-action: none;
+}
+.daynote-btn[data-active] { color: var(--sever); }
+.daynote-btn:disabled { opacity: 0.6; cursor: default; }
+
+/* §7.1 "Belge modu" — tek dokunuş, ardından ilk kullanımda onay örtüsü. */
+.document-btn {
+  background: none;
+  border: 0;
+  cursor: pointer;
+  padding: 0;
+  color: var(--ink-muted);
+  min-height: 44px;
+}
+.document-btn:disabled { opacity: 0.6; cursor: default; }
+
+.document-consent {
+  position: fixed;
+  inset: 0;
+  z-index: 50;
+  background: color-mix(in srgb, var(--backdrop) 92%, transparent);
+  display: grid;
+  place-items: center;
+  padding: var(--s-8);
+}
+.document-consent__box {
+  max-width: 30rem;
+  display: grid;
+  gap: var(--s-6);
+  background: var(--surface-raised);
+  border: 1px solid var(--hairline);
+  border-radius: var(--r-3);
+  padding: var(--s-8);
+}
+.document-consent__box p {
+  margin: 0;
+  color: var(--ink);
+  line-height: var(--lh-normal);
+}
+.document-consent__actions {
+  display: flex;
+  gap: var(--s-4);
+}
+.document-consent__actions button {
+  background: none;
+  border: 1px solid var(--hairline);
+  border-radius: var(--r-2);
+  padding: var(--s-2) var(--s-4);
+  cursor: pointer;
+  color: var(--ink);
+  min-height: 44px;
+}
+
+/* Max'ın "seni aradığı" gibi görünen açılış repliği (§C5/§15.2).
+   CTA metninden (CallButton, sabit "ANRUFEN") ayrı — bir ekranda tek
+   kişilikli ses öğesi olur (§15.2 v3.0 düzeltmesi). */
+.home__display {
+  margin: 0;
+  font-size: var(--t-display);
+  font-weight: 500;
+  line-height: var(--lh-tight);
+  letter-spacing: var(--track-tight);
+  color: var(--ink);
+  text-wrap: balance;
+  max-width: 20ch; /* 402px içinde iki satır garanti (§6.8.2) */
+}
+
+/* Uygulamanın ne olduğunu anlatan alt satır — arayüz dili Türkçe (§7.3),
+   Max'ın Almanca repliğinden ayrı. */
+.home__sub {
+  margin: 0;
+  max-width: 34ch;
+  color: var(--ink-muted);
+  font-size: var(--t-body);
+  line-height: var(--lh-normal);
+}
+
+/* İz grubu: ghost arkada, idle önde, aynı kutuda (§10.2). Kullanıcı kararı
+   (2026-07-30, ikinci tur): 48px→72px→96px. */
+.home__traces {
+  position: relative;
+  height: 96px;
+}
+.home__traces > .trace--ghost {
+  position: absolute;
+  inset: 0;
+}
+
+.home__meta {
+  text-transform: uppercase; /* Almanca → güvenli (§7.3) */
+  min-width: 0;
+  overflow-wrap: break-word;
+}
+
+/* Bekleyen mesaj / rapor satırı — MAX-GELISTIRME.md §5.1 ListRow. */
+.home__listrow {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  min-height: 44px;
+  color: var(--ink);
+  text-decoration: none;
+  border-bottom: 1px solid var(--hairline);
+  padding-bottom: var(--s-2);
+}
+@media (hover: hover) and (pointer: fine) {
+  .home__listrow:hover { color: var(--ink-muted); }
+}
+.voice-letter-row {
+  width: 100%;
+  background: none;
+  border: 0;
+  border-bottom: 1px solid var(--hairline);
+  font: inherit;
+  cursor: pointer;
+  text-align: left;
+}
+.home__report-pending {
+  color: var(--ink-muted);
+}
+
+/* Meta satırı + son seansların mini şeridi, aynı hizada (§10.2 ek).
+   flex-wrap: iki dilli metin uzunsa şerit alta düşer, satır taşmaz. */
+.home__meta-row {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: var(--s-4);
+  flex-wrap: wrap;
+}
+.home__strip {
+  display: block;
+  width: 96px;
+  flex: none;
+}
+
+/* "Nur 5 Minuten" (kısa seans) + "Fortschritt ansehen" — ikisi de sönük,
+   mono, aynı satır. Fortschritt artık dock'ta tek başına ortalanmış bir
+   buton değil (kullanıcı kararı 2026-07-30). */
+.home__links {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: var(--s-4);
+  flex-wrap: wrap;
+}
+.home__link {
+  text-decoration: none;
+  min-width: 0;
+  overflow-wrap: break-word;
+}
+@media (hover: hover) and (pointer: fine) {
+  .home__link:hover { color: var(--ink); }
+}
+
+/* Dock: meta + CTA + segmented, tek küme (§10.2). */
+.home__dock {
+  display: grid;
+  gap: var(--s-3);
+}
+
+/* ============================================================
+   /call — MAX-DESIGN.md §10.3. Papier zemin (§2, MAX-GELISTIRME.md —
+   koyu Espresso yüzü kaldırıldı), İz ekranın tek içeriği, sadece
+   sayaç/rozet/toggle/kapatma.
+   ============================================================ */
+
+.call-top {
+  display: inline-flex;
+  align-items: baseline; /* mono sayaç + mono rozet, optik hizalama (§6.8.3) */
+  transition: opacity var(--d-base) var(--ease), transform var(--d-base) var(--ease-in);
+}
+/* §2.3 bağlantı sekansı — oda susar: chrome çekilir, yalnız İz büyür. */
+.call-top--hidden {
+  opacity: 0;
+  transform: translateY(-6px);
+  pointer-events: none;
+}
+
+.call-elapsed {
+  color: var(--ink-muted);
+  font-size: calc(var(--t-label) * 3);
+  letter-spacing: var(--track-label);
+}
+
+.call-badge {
+  color: var(--ink-muted);
+  margin-left: var(--s-2);
+  font-size: calc(var(--t-label) * 3);
+}
+
+/* /call'ın stage'i, diğer ekranlardan farklı olarak dikey ortalanır — İz
+   ekranın tek içeriği ve gerçekten merkezde olması gereken tek şey (§6.3). */
+.frame[data-surface='call'] .stage {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+}
+
+.call-trace-wrap {
+  width: 100%;
+  transition: transform var(--d-base) var(--ease);
+  transform: scaleX(1) scaleY(1);
+}
+/* §2.3 — bağlanırken İz küçük ve sıkışık başlar, canlı olunca büyür.
+   Zemin sabit kalır, yalnızca İz odaklanır. */
+.call-trace-wrap--connecting {
+  transform: scaleX(0.92) scaleY(0.32);
+}
+
+.call-controls {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  gap: var(--s-6);
+  transition: opacity var(--d-base) var(--ease), transform var(--d-base) var(--ease-in);
+}
+.call-controls--hidden {
+  opacity: 0;
+  transform: translateY(6px);
+  pointer-events: none;
+}
+
+.call-controls__row {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  width: 100%;
+  gap: var(--s-4);
+}
+
+/* §2.2 — Ruhezustand kontrolü, sessiz, mono. */
+.call-rest-btn {
+  background: none;
+  border: 0;
+  cursor: pointer;
+  padding: 0;
+  color: var(--ink-muted);
+  min-height: 44px;
+}
+@media (hover: hover) and (pointer: fine) {
+  .call-rest-btn:hover { color: var(--ink); }
+}
+
+/* §2.2 — Ruhezustand örtüsü. Bir palet değil, tek amaçlı tek renkli örtü —
+   yeni --rest-ground/--rest-ink dışında bu iki değer başka hiçbir yerde
+   kullanılmaz (D5 ihlali değil, palet dışı, izole araç). */
+.call__rest {
+  position: fixed;
+  inset: 0;
+  z-index: 40;
+  background: var(--rest-ground);
+  display: grid;
+  place-items: center;
+  cursor: pointer;
+  transition: opacity var(--d-base) var(--ease);
+}
+.call__rest-timer {
+  font-size: var(--t-title);
+  color: var(--rest-ink);
+  letter-spacing: 0.04em;
+}
+
+/* §5.2 "Opt-in konuşma payı" — ekranın en üst kenarında ince bar, sayı yok
+   (D1: canlı skor/gramer göstergesi yasak — ama bu bir dil skoru değil,
+   sadece kimin konuştuğu, ve kullanıcı /settings'te kendi açıyor). */
+.call-talkbar {
+  position: fixed;
+  top: 0;
+  left: 0;
+  right: 0;
+  height: 2px;
+  background: var(--hairline);
+  z-index: 30;
+}
+.call-talkbar__fill {
+  height: 100%;
+  background: var(--you);
+  transition: width var(--d-fast) var(--ease);
+}
+
+/* Gerçek toggle — durum görsel olarak belli, pill buton değil (§9.4). */
+.call-toggle {
+  display: inline-flex;
+  align-items: center;
+  gap: var(--s-2);
+  background: none;
+  border: 0;
+  cursor: pointer;
+  color: var(--ink-muted);
+  min-height: 44px;
+}
+
+.call-toggle__track {
+  width: 36px;
+  height: 20px;
+  border-radius: 10px; /* İSTİSNA: fiziksel anahtar metaforu (§9.4) */
+  background: var(--surface-raised);
+  border: 1px solid var(--hairline);
+  position: relative;
+  display: inline-block;
+  flex: none;
+}
+
+.call-toggle__thumb {
+  position: absolute;
+  top: 2px;
+  left: 2px;
+  width: 16px;
+  height: 16px;
+  border-radius: 50%;
+  background: var(--ink);
+  transition: transform var(--d-fast) var(--ease), background var(--d-fast) var(--ease);
+}
+
+.call-toggle[aria-checked='true'] .call-toggle__track {
+  background: var(--you-dim);
+}
+
+.call-toggle[aria-checked='true'] .call-toggle__thumb {
+  transform: translateX(16px);
+  background: var(--you);
+}
+
+/* Notice — MAX-DESIGN.md §9.9. --max/--you dolgu/çizgi, metin her zaman --ink
+   (PAPIER.md §1 sorun 2 — Espresso'da bile tutarlılık için). */
+/* Otomatik kapanış geri sayımı (2026-10-14) */
+.call-abschluss { display: flex; align-items: center; justify-content: center; gap: var(--s-3); flex-wrap: wrap; }
+
+.call-notice {
+  border-left: 2px solid var(--max);
+  background: var(--surface);
+  color: var(--ink);
+  font-size: var(--t-label);
+  padding: var(--s-2) var(--s-3);
+  text-align: left;
+}
+
+.call-captions {
+  max-width: 32rem;
+  text-align: center;
+  color: var(--ink-muted);
+  font-size: var(--t-body);
+  line-height: var(--lh-normal);
+}
+
+/* Şema paneli (2026-10-09): MAX anlatırken kâğıttaki SVG şema. */
+.call-visual {
+  width: 100%;
+  max-width: 34rem;
+  margin: 0 0 var(--s-3);
+  background: #fff;
+  border: 1px solid var(--hairline);
+  border-radius: 8px;
+  padding: 8px;
+}
+.call-visual img { display: block; width: 100%; height: auto; max-height: 42vh; object-fit: contain; }
+.call-visual figcaption { display: flex; justify-content: space-between; align-items: center; gap: 8px; margin-top: 6px; font-size: 12px; color: #444; }
+.call-visual__x { background: none; border: 0; color: #666; cursor: pointer; min-height: 32px; }
+
+/* Altyazı (2026-10-09): cümle cümle, sese göre zamanlı; önceki soluk, şimdiki net; Begriffe vurgulu.
+   Suat: «kelime kelime akıyor, sese uymuyor … Begriffe'leri göreyim, uyumlu cümleler». */
+.call-sub {
+  width: 100%;
+  max-width: 34rem;
+  display: grid;
+  gap: 6px;
+  text-align: center;
+  margin-bottom: var(--s-3);
+}
+.call-sub__prev {
+  margin: 0;
+  color: var(--ink-faint);
+  font-size: var(--t-label);
+  line-height: 1.4;
+}
+.call-sub__now {
+  margin: 0;
+  color: var(--ink);
+  font-size: calc(var(--t-body) * 1.12);
+  line-height: 1.45;
+  font-weight: 450;
+}
+.call-sub__term {
+  background: color-mix(in srgb, var(--max) 18%, transparent);
+  color: inherit;
+  border-radius: 4px;
+  padding: 0 3px;
+  font-weight: 600;
+}
+.call-sub__du {
+  margin: 2px 0 0;
+  color: var(--ink-muted);
+  font-size: var(--t-label);
+  line-height: 1.4;
+}
+.call-sub__du .label { color: var(--ink-faint); margin-right: 4px; }
+.call-sub__terms {
+  display: flex;
+  flex-wrap: wrap;
+  justify-content: center;
+  gap: 6px;
+  margin-top: 4px;
+}
+.call-sub__chip {
+  font-size: 12px;
+  line-height: 1.3;
+  padding: 3px 8px;
+  border: 1px solid var(--hairline);
+  border-radius: 99px;
+  color: var(--ink-muted);
+  max-width: 100%;
+}
+.call-sub__chip b { color: var(--ink); font-weight: 600; }
+
+/* Fransızca seans: biriken altyazı + Türkçe çeviri (2026-09-16). */
+.call-caption-log {
+  width: 100%;
+  max-width: 32rem;
+  max-height: 38vh;
+  overflow-y: auto;
+  display: flex;
+  flex-direction: column;
+  gap: var(--s-3);
+  text-align: left;
+  overscroll-behavior: contain;
+}
+.call-caption-line {
+  display: flex;
+  flex-direction: column;
+  gap: 2px;
+  padding-left: var(--s-3);
+  border-left: 2px solid var(--ink-muted);
+}
+.call-caption-line--max { border-left-color: var(--max); }
+.call-caption-line__who { color: var(--ink-muted); }
+.call-caption-line__fr {
+  color: var(--ink);
+  font-size: var(--t-body);
+  line-height: var(--lh-normal);
+}
+.call-caption-line__tr {
+  color: var(--ink-muted);
+  font-size: var(--t-label);
+  line-height: var(--lh-normal);
+  font-style: italic;
+}
+
+/* ============================================================
+   /call/done — MAX-GELISTIRME.md §5.3. Sadece sayım, skor yok (D1).
+   ============================================================ */
+
+.done__chrome { color: var(--ink-muted); font-size: calc(var(--t-label) * 3); }
+
+.done__trace-wrap { width: 100%; }
+
+.done__duration {
+  margin: 0;
+  font-size: calc(var(--t-title) * 3);
+  color: var(--ink);
+}
+.done__duration-label {
+  display: block;
+  font-size: calc(var(--t-label) * 3);
+}
+
+.done__talkbar {
+  height: 6px;
+  border-radius: var(--r-2);
+  background: var(--surface-raised);
+  border: 1px solid var(--hairline);
+  overflow: hidden;
+}
+.done__talkbar-fill {
+  height: 100%;
+  background: var(--you);
+}
+.done__talkbar-label { color: var(--ink-muted); font-size: calc(var(--t-micro) * 3); }
+
+.done__counts {
+  display: grid;
+  gap: var(--s-3);
+  padding-top: var(--s-3);
+  border-top: 1px solid var(--hairline);
+  margin: 0;
+}
+.done__count-row {
+  display: flex;
+  align-items: baseline;
+  gap: var(--s-3);
+}
+.done__count-row dt { color: var(--ink); font-size: calc(var(--t-body) * 3); }
+.done__count-label {
+  margin: 0;
+  color: var(--ink-muted);
+  font-size: calc(var(--t-label) * 3);
+}
+
+.done__notice {
+  color: var(--ink-muted);
+  font-size: calc(var(--t-label) * 3);
+}
+
+.done__status {
+  color: var(--ink-muted);
+  font-size: calc(var(--t-micro) * 3);
+}
+
+.done__report-link {
+  color: var(--ink-muted);
+  text-decoration: none;
+  font-size: calc(var(--t-label) * 3);
+}
+@media (hover: hover) and (pointer: fine) {
+  .done__report-link:hover { color: var(--ink); }
+}
+
+/* ============================================================
+   /reports/[id] — MAX-GELISTIRME.md §5.5. "Ürünün eksik yarısı."
+   ============================================================ */
+
+.report__title { color: var(--ink-muted); }
+.report__empty { color: var(--ink-muted); }
+
+.report__trace { width: 100%; }
+
+.report__summary {
+  margin: 0;
+  color: var(--ink);
+  font-size: var(--t-body);
+  line-height: var(--lh-normal);
+}
+
+.report__difficulty {
+  color: var(--ink-muted);
+  font-size: var(--t-label);
+}
+.report__measuring {
+  color: var(--ink-muted);
+  font-size: var(--t-label);
+}
+.report__pausemap {
+  margin: 0;
+  padding: 0;
+  list-style: none;
+  display: grid;
+  gap: var(--s-3);
+}
+.report__pausemap-row {
+  display: grid;
+  grid-template-columns: minmax(6rem, 9rem) 1fr auto;
+  align-items: center;
+  gap: var(--s-3);
+}
+.report__pausemap-label { color: var(--ink); font-size: var(--t-label); }
+.report__pausemap-rail { display: block; height: 6px; border-radius: 999px; background: var(--hairline); overflow: hidden; }
+.report__pausemap-fill { display: block; height: 100%; background: var(--max); }
+.report__pausemap-meta { color: var(--ink-muted); font-size: var(--t-label); white-space: nowrap; }
+.report__pausemap-note { margin: var(--s-3) 0 0; color: var(--ink-muted); }
+
+.report__section {
+  display: grid;
+  gap: var(--s-3);
+  padding-top: var(--s-4);
+  border-top: 1px solid var(--hairline);
+}
+.report__section h2 { margin: 0; }
+
+.report__realmetrics {
+  margin: 0;
+  display: grid;
+  gap: var(--s-2);
+}
+.report__realmetrics-row {
+  display: flex;
+  justify-content: space-between;
+  gap: var(--s-3);
+}
+.report__realmetrics-row dt {
+  color: var(--ink-muted);
+  font-size: var(--t-label);
+}
+.report__realmetrics-row dd {
+  margin: 0;
+  color: var(--ink);
+}
+.report__realmetrics-note {
+  color: var(--ink-muted);
+  margin: 0;
+}
+
+.report__wins,
+.report__gaps,
+.report__words {
+  margin: 0;
+  padding: 0;
+  list-style: none;
+  display: grid;
+  gap: var(--s-2);
+}
+.report__wins li,
+.report__gaps li {
+  color: var(--ink);
+}
+.report__gaps-note {
+  color: var(--ink-muted);
+  font-size: var(--t-label);
+  margin: 0;
+}
+
+/* §7.3 "İkinci deneme" — retry_attempts sessions/turns/error_instances'a
+   asla girmez, yalnız burada, bu widget içinde yaşar. */
+.retry-widget__list {
+  margin: 0;
+  padding: 0;
+  list-style: none;
+  display: grid;
+  gap: var(--s-6);
+}
+.retry-widget {
+  display: grid;
+  gap: var(--s-2);
+}
+.retry-widget__context { color: var(--ink); }
+.retry-widget__target { color: var(--ink-muted); }
+.retry-widget__repeat { color: var(--ink-muted); margin: 0; }
+.retry-widget__play {
+  justify-self: start;
+  background: none;
+  border: 1px solid var(--hairline);
+  border-radius: 999px;
+  padding: var(--s-1) var(--s-3);
+  color: var(--ink-muted);
+  cursor: pointer;
+}
+.retry-widget__play:disabled { opacity: 0.5; cursor: default; }
+.retry-widget__result {
+  margin: 0;
+  color: var(--ink-muted);
+  font-size: var(--t-label);
+}
+.retry-widget__result--hit { color: var(--you); }
+.retry-widget__btn {
+  justify-self: start;
+  background: none;
+  border: 1px solid var(--hairline);
+  border-radius: var(--r-2);
+  padding: var(--s-2) var(--s-4);
+  cursor: pointer;
+  color: var(--ink-muted);
+  min-height: 44px;
+  -webkit-user-select: none;
+  user-select: none;
+  touch-action: none;
+}
+.retry-widget__btn[data-active] { color: var(--sever); border-color: var(--sever); }
+.retry-widget__btn:disabled { opacity: 0.6; cursor: default; }
+.report__words {
+  grid-auto-flow: column;
+  grid-template-columns: none;
+  flex-wrap: wrap;
+  display: flex;
+  gap: var(--s-3);
+}
+.report__words li { color: var(--ink-muted); }
+
+.report__no-errors { color: var(--ink-muted); }
+
+.report__fossil-intro { margin: 0; color: var(--ink-muted); }
+.report__fossil-rule {
+  margin: 0;
+  padding: var(--s-3);
+  background: var(--surface);
+  border-left: 2px solid var(--max);
+  color: var(--ink);
+}
+
+.report__error {
+  display: grid;
+  gap: var(--s-1);
+  padding-bottom: var(--s-3);
+}
+.report__error[data-disputed] { opacity: 0.5; }
+.report__error-label { color: var(--ink-muted); }
+.report__error-utterance {
+  margin: 0;
+  color: var(--ink);
+  text-decoration: line-through;
+  text-decoration-color: var(--ink-faint);
+}
+.report__error-correction {
+  margin: 0;
+  color: var(--ink);
+  text-decoration: underline;
+  text-decoration-color: var(--max);
+  text-underline-offset: 3px;
+}
+.report__error-explain {
+  margin: 0;
+  color: var(--ink-muted);
+  font-size: var(--t-label);
+}
+.turn-compare {
+  display: flex;
+  gap: var(--s-3);
+}
+.turn-compare__btn {
+  background: none;
+  border: 1px solid var(--hairline);
+  border-radius: 999px;
+  padding: var(--s-1) var(--s-3);
+  color: var(--ink-muted);
+  cursor: pointer;
+  min-height: 32px;
+}
+.turn-compare__btn:disabled { opacity: 0.5; cursor: default; }
+.report__error-dispute,
+.report__error-disputed {
+  background: none;
+  border: 0;
+  padding: 0;
+  cursor: pointer;
+  color: var(--ink-muted);
+  justify-self: start;
+  min-height: 44px;
+}
+
+.report__signature {
+  color: var(--ink-faint);
+  text-align: left;
+}
+
+.report__followup-btn {
+  background: none;
+  border: 0;
+  padding: 0;
+  cursor: pointer;
+  color: var(--ink-muted);
+  justify-self: start;
+  min-height: 44px;
+}
+.report__followup-done {
+  margin: 0;
+  color: var(--ink-muted);
+}
+
+.report__dock {
+  display: flex;
+  gap: var(--s-3);
+}
+
+/* ============================================================
+   /reports/[id]/text — MAX-GELISTIRME.md §5.6.
+   ============================================================ */
+
+.report-text__trace { width: 100%; }
+
+.report-text__lines {
+  display: grid;
+  gap: var(--s-4);
+}
+.report-text__line {
+  margin: 0;
+  padding-left: var(--s-3);
+  border-left: 2px solid var(--hairline);
+  color: var(--ink);
+  line-height: var(--lh-normal);
+}
+.report-text__line[data-speaker='you'] { border-left-color: var(--you); }
+.report-text__line[data-speaker='max'] { border-left-color: var(--max); }
+.report-text__speaker {
+  display: block;
+  margin-bottom: 2px;
+}
+
+.report-text__empty { color: var(--ink-muted); }
+
+/* ============================================================
+   /reports — MAX-GELISTIRME.md §5.4. Rapor listesi.
+   ============================================================ */
+
+.reports-list {
+  display: grid;
+  gap: var(--s-1);
+}
+.reports-list__row {
+  display: grid;
+  grid-template-columns: 64px 1fr auto;
+  align-items: center;
+  gap: var(--s-3);
+  padding-block: var(--s-3);
+  border-bottom: 1px solid var(--hairline);
+  text-decoration: none;
+  color: inherit;
+  min-height: 44px;
+}
+.reports-list__date { color: var(--ink); }
+.reports-list__meta {
+  display: block;
+  color: var(--ink-muted);
+  font-size: var(--t-label);
+}
+.reports-list__score { color: var(--ink-muted); }
+
+.reports-list__empty { color: var(--ink-muted); }
+
+.reports-list__search {
+  display: flex;
+  align-items: center;
+  gap: var(--s-3);
+  margin-bottom: var(--s-6);
+}
+.reports-list__search-input {
+  flex: 1;
+  min-width: 0;
+  min-height: 44px;
+  padding: var(--s-2) var(--s-3);
+  background: none;
+  border: 1px solid var(--hairline);
+  border-radius: var(--s-2);
+  color: var(--ink);
+  font-size: var(--t-body);
+}
+.reports-list__search-clear { color: var(--ink-muted); white-space: nowrap; }
+.reports-list__row--search {
+  grid-template-columns: 1fr;
+}
+.reports-list__snippet {
+  display: block;
+  color: var(--ink-muted);
+  font-size: var(--t-label);
+  margin-top: var(--s-1);
+}
+.reports-list__snippet mark {
+  background: none;
+  color: var(--ink);
+  font-weight: 500;
+}
+
+/* ============================================================
+   /settings — MAX-GELISTIRME.md §5.8.
+   ============================================================ */
+
+.settings__section {
+  display: grid;
+  gap: var(--s-1);
+  padding-block: var(--s-4);
+  border-top: 1px solid var(--hairline);
+}
+.settings__section-title { margin-bottom: var(--s-2); }
+
+.settings__link {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  min-height: 44px;
+  color: var(--ink);
+  text-decoration: none;
+}
+@media (hover: hover) and (pointer: fine) {
+  .settings__link:hover { color: var(--ink-muted); }
+}
+.settings__link--destructive { color: var(--sever); }
+.settings__link--destructive span:first-child { color: var(--ink); }
+.settings__empty { color: var(--ink-muted); }
+
+/* ============================================================
+   /settings/memory
+   ============================================================ */
+
+.memrow {
+  display: grid;
+  gap: var(--s-2);
+  padding-block: var(--s-3);
+  border-bottom: 1px solid var(--hairline);
+}
+.memrow[data-hidden] { opacity: 0.5; }
+.memrow__text { margin: 0; color: var(--ink); line-height: var(--lh-normal); }
+.memrow__actions { display: flex; gap: var(--s-4); }
+.memrow__action {
+  background: none;
+  border: 0;
+  padding: 0;
+  cursor: pointer;
+  color: var(--ink-muted);
+  min-height: 44px;
+}
+.memrow__action[data-active] { color: var(--ink); }
+.memrow__action--destructive { color: var(--sever); }
+
+.blocklist { display: grid; gap: var(--s-3); }
+.blocklist__items { list-style: none; margin: 0; padding: 0; display: grid; gap: var(--s-2); }
+.blocklist__item {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  color: var(--ink);
+}
+.blocklist__remove {
+  background: none;
+  border: 0;
+  cursor: pointer;
+  color: var(--ink-muted);
+  font-size: var(--t-title);
+  line-height: 1;
+  min-width: 44px;
+  min-height: 44px;
+}
+.blocklist__empty { color: var(--ink-muted); font-size: var(--t-label); }
+.blocklist__add { display: flex; gap: var(--s-2); }
+.blocklist__input {
+  flex: 1;
+  min-height: 44px;
+  padding-inline: var(--s-3);
+  background: var(--surface-raised);
+  border: 1px solid var(--hairline);
+  border-radius: var(--r-2);
+  color: var(--ink);
+  font-family: var(--font-sans);
+  font-size: var(--t-body);
+}
+.blocklist__add-btn {
+  min-height: 44px;
+  padding-inline: var(--s-4);
+  background: var(--surface-raised);
+  border: 1px solid var(--hairline);
+  border-radius: var(--r-2);
+  cursor: pointer;
+  color: var(--ink);
+}
+
+.reset-confirm { display: grid; gap: var(--s-3); }
+.reset-confirm__text { margin: 0; color: var(--ink-muted); }
+.reset-confirm__actions { display: flex; gap: var(--s-4); }
+
+/* /settings/delete */
+.delete-warn { color: var(--ink-muted); }
+.delete-error { color: var(--sever); }
+
+/* /settings/events */
+.event-form { display: grid; gap: var(--s-3); }
+.event-form__select {
+  min-height: 44px;
+  padding-inline: var(--s-3);
+  background: var(--surface-raised);
+  border: 1px solid var(--hairline);
+  border-radius: var(--r-2);
+  color: var(--ink);
+  font-family: var(--font-sans);
+  font-size: var(--t-body);
+}
+
+/* Konu paneli (2026-10-11) — açılır kapanır, küçük */
+.call-fortschritt { margin: 0 0 8px; font-size: 12px; color: var(--ink-soft, #444); border: 1px solid var(--line, #e4e4e7); border-radius: 10px; padding: 6px 10px; max-height: 38vh; overflow: auto; }
+.call-fortschritt summary { cursor: pointer; list-style: revert; }
+.call-fortschritt p { margin: 6px 0; }
+.call-fortschritt ul { margin: 4px 0 0; padding-left: 16px; }
+.call-fortschritt li { margin: 2px 0; }
+.call-fortschritt .cf-sitzt, .call-fortschritt .cf-gefestigt { color: #15803d; }
+.call-fortschritt .cf-unsicher { color: #b45309; }
+.call-fortschritt .cf-offen { color: #71717a; }
+
+/* Soru kutusu (2026-10-27): uzun / çok parçalı MAX sorusu cevap beklerken ekranda numaralı kalır. */
+.call-frage {
+  width: 100%;
+  max-width: 34rem;
+  margin: 0 0 var(--s-3);
+  background: var(--surface-raised);
+  border: 1px solid var(--hairline);
+  border-radius: 8px;
+  padding: 10px 14px;
+}
+.call-frage ol { margin: 6px 0 0; padding-left: 1.3em; font-size: var(--t-body); color: var(--ink); }
+.call-frage li { margin-bottom: 4px; }
+
+/* Prüfungsuhr + Prüfungsmaterial (2026-11-15): gerçek süre ekranda; pasaj / Aufgabenstellung / adım materyali sınav boyunca görünür. */
+.call-uhr { margin-left: var(--s-2, 8px); font-size: var(--t-body); color: var(--ink); }
+.call-uhr--vorbereitung { color: #1d4ed8; }
+.call-uhr--ende { color: #b45309; }
+.call-vorb { margin: 0 0 var(--s-3); }
+.call-material {
+  width: 100%;
+  max-width: 40rem;
+  margin: 0 0 var(--s-3);
+  background: var(--surface-raised);
+  border: 1px solid var(--hairline);
+  border-radius: 8px;
+  padding: 10px 14px;
+}
+.call-material__text {
+  margin: 6px 0 0;
+  max-height: 42vh;
+  overflow-y: auto;
+  white-space: pre-wrap;
+  font-family: inherit;
+  font-size: var(--t-body);
+  line-height: 1.5;
+  color: var(--ink);
+}
+.call-material__hinweis { margin: 6px 0 0; font-size: var(--t-body); color: var(--ink); }

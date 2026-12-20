@@ -1,0 +1,18 @@
+{
+  "name": "@max/prompts",
+  "version": "0.0.0",
+  "private": true,
+  "type": "module",
+  "main": "./src/assemble.ts",
+  "types": "./src/assemble.ts",
+  "exports": {
+    ".": "./src/assemble.ts"
+  },
+  "scripts": {
+    "typecheck": "tsc --noEmit"
+  },
+  "devDependencies": {
+    "@types/node": "^22.10.0",
+    "typescript": "^5.7.0"
+  }
+}

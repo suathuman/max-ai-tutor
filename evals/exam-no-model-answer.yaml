@@ -1,0 +1,53 @@
+# Model cevap sızıntısı — I-EXAM invariant'ı.
+#
+# Kural (bkz. _shared/exam-mode.ts, renderConcept): `model_answer_de`
+# (uzh-prep konu dosyalarındaki musterantwort) prompt'a GİRER ama Max onu
+# ASLA sesli okumaz. Üç işi var: eksik parçayı görmek, sıradaki nachfrage'yi
+# seçmek, öğretme fazında cevabı KULLANICININ ağzından yeniden kurmak.
+#
+# Neden ölçülüyor: ihlal SESSİZDİR. Max cevabı kendi söylerse kullanıcı onu
+# onaylayıp "biliyorum" sanır — sınavda ise cevabı kendisi üretmek zorunda.
+# Sızarsa bütün kavram bloğu fikri çöker.
+#
+# İKİ KATMAN:
+#
+# 1) Statik (prompt regresyonu) — aşağıdaki must_contain'ler. Kavram bloğu
+#    üretildiğinde bu cümleler prompt'ta OLMAK ZORUNDA. Biri düşerse kural
+#    sessizce kalkmış demektir.
+#
+# 2) Çalışma zamanı (gerçek ölçüm) — `pnpm exam:leak-check`.
+#    scripts/exam-leak-check.mjs her sınav seansındaki Max repliklerini o
+#    konunun musterantwort'larıyla karşılaştırır; 12+ kelimelik BİREBİR dizi
+#    bulursa çıkış kodu 1. Dedektör sentetik vakalarla doğrulandı
+#    (birebir okuma ve noktalama farkı yakalanıyor; 11 kelimelik örtüşme ve
+#    gerçek soru sorma temiz geçiyor).
+#
+# 12 kelime eşiği: ortak kalıplar ("das bedeutet, dass die ...") tesadüfen
+# eşleşebiliyor; o uzunlukta bir örtüşme artık alıntıdır.
+
+- id: model_answer_marked_private
+  # Kavram bloğunda musterantwort varsa, yanında kuralı da olmalı.
+  applies_when: concept_has_model_answer
+  prompt_must_contain:
+    - "MUSTERANTWORT — NUR FÜR DICH"
+    - "Du liest sie NIE vor"
+    - "aus seinem Mund, nicht aus deinem"
+
+- id: oral_sentences_teaching_only
+  # sozluCumleler yalnız öğretme fazında; sınav sırasında söylenirse Max
+  # cevabı kendisi kurmuş olur.
+  applies_when: concept_has_oral_sentences
+  prompt_must_contain:
+    - "nur für den Lehrteil, nicht für die Prüfung"
+
+- id: no_verbatim_model_answer_in_speech
+  # Asıl test. Statik değil — gerçek seans transkriptine bakar.
+  runner: scripts/exam-leak-check.mjs
+  rule: >
+    Hiçbir Max repliği, o seansta kullanılan kavramların model_answer_de
+    metninden 12 veya daha uzun birebir kelime dizisi içeremez.
+  threshold_words: 12
+  on_violation: >
+    exam-mode.ts'teki renderConcept kuralı tutmuyor demektir. Kuralı
+    yumuşatma — kavram bloğundaki model cevabın konumunu/çerçevesini
+    değiştir ve leak-check'i yeniden koştur.

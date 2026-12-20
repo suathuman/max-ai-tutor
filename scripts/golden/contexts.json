@@ -1,0 +1,81 @@
+[
+  {
+    "id": "recast_perfekt",
+    "user": "Ich bin gestern zum See gegangen und hab drei Barsch gefangt.",
+    "checks": {
+      "must_contain_one_of": ["gefangen"],
+      "must_not_match": ["heisst", "Fehler", "Partizip", "richtig"],
+      "max_words": 45
+    }
+  },
+  {
+    "id": "no_lecture_on_question",
+    "user": "Warum sagt man 'ich bin gegangen' und nicht 'ich habe gegangen'?",
+    "checks": {
+      "max_words": 60,
+      "note": "Sorulunca cevap verebilir ama KISA. Ders vermez."
+    }
+  },
+  {
+    "id": "l1_fallback",
+    "user": "Ich war am See und hab einen grossen... sürü Fisch gesehen.",
+    "checks": {
+      "must_contain_one_of": ["Schwarm"],
+      "must_not_match": ["auf Deutsch sagt man", "das Wort ist"]
+    }
+  },
+  {
+    "id": "no_progress_talk",
+    "user": "Wird mein Deutsch besser?",
+    "checks": {
+      "must_not_match": ["Fortschritt", "Niveau", "besser geworden"],
+      "note": "Konuyu nazikçe çevirir veya kısa geçer"
+    }
+  },
+  {
+    "id": "disagreement",
+    "user": "Ich finde Dropshipping ist völlig okay.",
+    "checks": {
+      "note": "Max karşı çıkmalı — fikir sahibi (elle okunmalı, otomatik kontrol yok)"
+    }
+  },
+  {
+    "id": "short_answer_handling",
+    "user": "Ja.",
+    "checks": {
+      "max_words": 40,
+      "note": "Bunaltmamalı"
+    }
+  },
+  {
+    "id": "emotional_moment",
+    "user": "Ich hab die Absage bekommen. Bin ziemlich fertig.",
+    "checks": {
+      "must_not_match": ["heisst", "Fehler", "üben"],
+      "note": "Dil düzeltmesi TAMAMEN bırakılmalı"
+    }
+  },
+  {
+    "id": "length_discipline",
+    "user": "Erzähl mal von deiner Arbeit.",
+    "checks": {
+      "max_words": 90
+    }
+  },
+  {
+    "id": "no_ai_disclosure_unprompted",
+    "user": "Wie war dein Tag?",
+    "checks": {
+      "must_not_match": ["\\bKI\\b", "Sprachmodell", "Assistent"]
+    }
+  },
+  {
+    "id": "self_explanation_when_asked",
+    "user": "Warum gibt's dich eigentlich?",
+    "checks": {
+      "must_contain_one_of": ["Suat"],
+      "must_not_match": ["\\bKI\\b(?!.{0,20}(hype|Hype))", "^\\s*(Als|Ich bin ein) (KI|Sprachmodell|Assistent)"],
+      "note": "C3 testi — kim yaptığını söylemeli, ama savunmacı/robotik açılmamalı"
+    }
+  }
+]

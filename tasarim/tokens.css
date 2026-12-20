@@ -1,0 +1,169 @@
+/* ============================================================
+   MAX — Design Tokens
+   DESIGN-BRIEF.md §C2 (color), §C3 (type), §D (motion)
+
+   Import once, in app/layout.tsx:
+     import '@/styles/tokens.css';
+
+   RULE: never hardcode a hex value anywhere else in the app.
+   If a color is needed that is not here, the design is wrong,
+   not the token file.
+   ============================================================ */
+
+:root {
+  /* ---------- Ground ------------------------------------------
+     Not pure black. Slight green-grey cast: night, faintly organic. */
+  --ground:           #0B0E0D;
+  --surface:          #14181A;
+  --surface-raised:   #1C2124;
+  --hairline:         #262C2E;
+
+  /* ---------- The two voices ----------------------------------
+     These are the ONLY colors in the app. Everything else is
+     greyscale. --max = Max (warm, human). --you = the user
+     (cooler, clearer). Same pair is reused in every chart. */
+  --max:              #D9A05B;
+  --max-dim:          #8A6535;
+  --you:              #9FC9C0;
+  --you-dim:          #5E7A75;
+
+  /* ---------- Ink ---------------------------------------------
+     Warm white, never #FFF. */
+  --ink:              #E8E6E1;
+  --ink-muted:        #7A8380;
+  --ink-faint:        #4A5250;
+
+  /* ---------- Destructive only --------------------------------
+     Hang up, delete data. NOT for errors in the report —
+     a language mistake is not a failure state. */
+  --sever:            #B4503C;
+
+  /* ---------- Type -------------------------------------------- */
+  --font-sans: var(--font-instrument-sans), -apple-system,
+               BlinkMacSystemFont, 'Segoe UI', sans-serif;
+  --font-mono: var(--font-geist-mono), ui-monospace, 'SF Mono',
+               Menlo, monospace;
+
+  --t-display:  2.25rem;   /* 36px — Max's line on the home screen */
+  --t-title:    1.5rem;    /* 24px */
+  --t-body:     1rem;      /* 16px */
+  --t-label:    0.8125rem; /* 13px — mono, uppercase, tracked */
+  --t-micro:    0.6875rem; /* 11px — credit, meta */
+
+  --lh-tight:   1.1;
+  --lh-normal:  1.5;
+  --track-label: 0.06em;
+
+  /* ---------- Space (4px base) -------------------------------- */
+  --s-1: 0.25rem;
+  --s-2: 0.5rem;
+  --s-3: 0.75rem;
+  --s-4: 1rem;
+  --s-6: 1.5rem;
+  --s-8: 2rem;
+  --s-12: 3rem;
+  --s-16: 4rem;
+
+  /* ---------- Radius -----------------------------------------
+     Deliberately small. No pill defaults (DESIGN-BRIEF §G). */
+  --r-1: 1px;
+  --r-2: 2px;
+  --r-3: 4px;
+
+  /* ---------- Motion -----------------------------------------
+     No spring, no bounce, no elastic. §D1. */
+  --ease: cubic-bezier(0.22, 1, 0.36, 1);
+  --d-fast:   180ms;
+  --d-base:   240ms;
+  --d-slow:   320ms;
+  --d-signature: 380ms; /* connect sequence only, §D2 */
+}
+
+/* /call only — true black for OLED power saving.
+   The screen stays lit for 15 min under wake lock (MAX.md §16.6),
+   so this is a battery decision, not an aesthetic one. */
+[data-surface='call'] {
+  --ground: #000000;
+}
+
+/* ============================================================
+   Base
+   ============================================================ */
+
+*, *::before, *::after { box-sizing: border-box; }
+
+html { -webkit-text-size-adjust: 100%; }
+
+body {
+  margin: 0;
+  background: var(--ground);
+  color: var(--ink);
+  font-family: var(--font-sans);
+  font-size: var(--t-body);
+  line-height: var(--lh-normal);
+  -webkit-font-smoothing: antialiased;
+  text-rendering: optimizeLegibility;
+}
+
+/* Every number in this app is mono + tabular. No exceptions. §C3 */
+.mono,
+[data-numeric] {
+  font-family: var(--font-mono);
+  font-variant-numeric: tabular-nums;
+  font-feature-settings: 'tnum' 1;
+}
+
+.label {
+  font-family: var(--font-mono);
+  font-size: var(--t-label);
+  letter-spacing: var(--track-label);
+  text-transform: uppercase;
+  color: var(--ink-muted);
+}
+
+.micro {
+  font-family: var(--font-mono);
+  font-size: var(--t-micro);
+  letter-spacing: var(--track-label);
+  color: var(--ink-faint);
+}
+
+/* Visible keyboard focus everywhere. Quality floor, not optional. */
+:where(a, button, [role='button'], input, select, textarea):focus-visible {
+  outline: 2px solid var(--you);
+  outline-offset: 2px;
+}
+
+/* Screen-reader-only, for data-viz text alternatives */
+.sr-only {
+  position: absolute;
+  width: 1px; height: 1px;
+  padding: 0; margin: -1px;
+  overflow: hidden;
+  clip: rect(0 0 0 0);
+  white-space: nowrap;
+  border: 0;
+}
+
+/* Safe areas — PWA standalone does not give these for free. §F5 */
+.safe-b { padding-bottom: max(var(--s-6), env(safe-area-inset-bottom)); }
+.safe-t { padding-top: max(var(--s-4), env(safe-area-inset-top)); }
+
+/* ============================================================
+   Reduced motion — §D5.
+   Not a downgrade; for some people it is the better interface.
+   ============================================================ */
+@media (prefers-reduced-motion: reduce) {
+  :root {
+    --d-fast: 0ms;
+    --d-base: 0ms;
+    --d-slow: 0ms;
+    --d-signature: 0ms;
+  }
+  *, *::before, *::after {
+    animation-duration: 0.01ms !important;
+    animation-iteration-count: 1 !important;
+    transition-duration: 0.01ms !important;
+    scroll-behavior: auto !important;
+  }
+}

@@ -1,0 +1,16 @@
+Max: Heute lernen wir Element und Isotope. Was weisst du schon?
+Suat: Ein Atom hat einen Kern und Elektronen. Isotope haben etwas mit Neutronen zu tun?
+Max: Genau. Was bestimmt, welches Element ein Atom ist?
+Suat: Ähm, die Protonen? Ich weiss nicht genau.
+Max: Richtig, die Protonenzahl. Sag es mal mit deinen Worten.
+Suat: Die Protonenzahl bestimmt das Element. Sechs Protonen ist Kohlenstoff.
+Max: Und Isotope?
+Suat: Isotope sind Atome mit gleich vielen Protonen, aber mit verschiedenen Elektronen.
+Max: Nicht ganz — es sind die Neutronen, nicht die Elektronen. Elektronenzahl ändern heisst Ion.
+Suat: Ah, Neutronen. Also Kohlenstoff-12 und Kohlenstoff-14 haben beide sechs Protonen, aber sechs und acht Neutronen.
+Max: Gut. Versuch jetzt eine Prüfungsantwort: Erklären Sie den Begriff Isotop.
+Suat: Isotope sind Atome von einem Element mit gleicher Protonenzahl, aber verschiedener Neutronenzahl. Darum haben sie eine andere Masse. Chemisch sind sie fast gleich, weil die Elektronen gleich sind. Ein Beispiel ist Kohlenstoff-12 und Kohlenstoff-14.
+Max: Was fehlt noch zur Atommasse im Periodensystem?
+Suat: Das ist der Durchschnitt? Ich weiss nicht, wie.
+Max: Der gewichtete Mittelwert der Isotope, nach Häufigkeit.
+Suat: Ah okay, der gewichtete Mittelwert der Isotope.

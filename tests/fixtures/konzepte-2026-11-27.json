@@ -1,0 +1,937 @@
+{
+ "_not": "2026-11-27 exam_concepts (jury_questions, trap) of the five subtopics of the last five real sessions — study content only.",
+ "konzepte": [
+  {
+   "id": "4c47f30d-3c1c-423b-9bd7-318d7e8f8284",
+   "subtopic_id": "bio-mol-02",
+   "term_de": "Enzyme I — Wirkungsweise und Spezifität",
+   "trap": null,
+   "jury_questions": [
+    {
+     "de": "Erklären Sie, was ein Enzym ist, und begründen Sie, warum es nicht verbraucht wird.",
+     "tr": "Enzimin ne olduğunu açıklayın ve neden tükenmediğini gerekçelendirin."
+    },
+    {
+     "de": "Wie beschleunigt ein Enzym eine Reaktion? Zeichnen Sie den Verlauf mit und ohne Enzym.",
+     "tr": "Enzim tepkimeyi nasıl hızlandırır? Enzimli ve enzimsiz eğriyi çizin."
+    },
+    {
+     "de": "Verändert ein Enzym die Lage des Gleichgewichts? Begründen Sie Ihre Antwort.",
+     "tr": "Enzim dengenin yerini değiştirir mi? Cevabınızı gerekçelendirin."
+    },
+    {
+     "de": "Beschreiben Sie den Ablauf von der Bindung des Substrats bis zur Freisetzung des Produkts.",
+     "tr": "Substratın bağlanmasından ürünün ayrılmasına kadar süreci anlatın."
+    },
+    {
+     "de": "Warum bekommen manche Erwachsene von einem Glas Milch Bauchschmerzen?",
+     "tr": "Bazı yetişkinlerde bir bardak süt neden karın ağrısı yapar?"
+    },
+    {
+     "de": "Warum entfernt Waschmittel Blutflecken schon bei 30 Grad?",
+     "tr": "Deterjan kan lekesini neden 30 derecede bile çıkarır?"
+    },
+    {
+     "de": "Erklären Sie die beiden Bedeutungen der Spezifität an einem Beispiel.",
+     "tr": "Spesifikliğin iki anlamını bir örnekle açıklayın."
+    },
+    {
+     "de": "Warum gilt das Schlüssel-Schloss-Modell heute als überholt?",
+     "tr": "Kilit-anahtar modeli bugün neden aşılmış sayılıyor?"
+    },
+    {
+     "de": "Sind alle Proteine Enzyme? Begründen Sie.",
+     "tr": "Her protein enzim midir? Gerekçelendirin."
+    }
+   ]
+  },
+  {
+   "id": "e441b4d6-51cf-456b-ba9f-a33875e91c61",
+   "subtopic_id": "bio-mol-02",
+   "term_de": "Enzyme II — Temperatur, pH und Hemmung",
+   "trap": null,
+   "jury_questions": [
+    {
+     "de": "Beschreiben Sie den Verlauf der Temperaturkurve und begründen Sie, warum sie unsymmetrisch ist.",
+     "tr": "Sıcaklık eğrisini anlatın ve neden simetrik olmadığını gerekçelendirin."
+    },
+    {
+     "de": "Warum arbeiten Pepsin und die Darmenzyme bei ganz verschiedenen pH-Werten?",
+     "tr": "Pepsin ile bağırsak enzimleri neden çok farklı pH değerlerinde çalışır?"
+    },
+    {
+     "de": "Erklären Sie den Unterschied zwischen kompetitiver und nicht kompetitiver Hemmung.",
+     "tr": "Yarışmalı ve yarışmasız ket vurma arasındaki farkı açıklayın."
+    },
+    {
+     "de": "Wie würden Sie im Versuch entscheiden, welche Hemmungsart vorliegt?",
+     "tr": "Hangi ket vurma türü olduğuna deneyde nasıl karar verirdiniz?"
+    },
+    {
+     "de": "Warum ist Fieber über 42 Grad lebensgefährlich?",
+     "tr": "Ateşin 42 dereceyi geçmesi neden ölümcüldür?"
+    },
+    {
+     "de": "Warum arbeitet ein Enzym nach dem Kühlschrank weiter, nach dem Kochtopf aber nie?",
+     "tr": "Bir enzim buzdolabından sonra çalışmayı sürdürür de tencereden sonra neden hiç çalışmaz?"
+    },
+    {
+     "de": "Was geschieht mit einem Enzym oberhalb seines Temperaturoptimums, und ist das umkehrbar?",
+     "tr": "Optimumun üstünde enzime ne olur ve bu geri döner mi?"
+    },
+    {
+     "de": "Was ist ein Kofaktor und wozu wird er gebraucht?",
+     "tr": "Kofaktör nedir ve ne işe yarar?"
+    }
+   ]
+  },
+  {
+   "id": "44e22431-6269-4f7a-b2f4-1c576edb858f",
+   "subtopic_id": "bio-mol-02",
+   "term_de": "Enzyme I — Wirkungsweise und Spezifität",
+   "trap": "Der teuerste Fehler ist der Satz «das Enzym macht die Reaktion möglich». Ein Enzym senkt nur die Aktivierungsenergie; es liefert keine Energie und verschiebt das Gleichgewicht nicht. Zweite Falle: Substratspezifität und Wirkungsspezifität werden vertauscht. Merke — Substrat = welcher Stoff, Wirkung = welche Reaktion. Dritte Falle: «Enzyme sind Proteine» ohne das Wort «fast» — Ribozyme sind die Ausnahme. | Merksatz: Das Enzym senkt den Berg, aber es verschiebt das Ziel nicht.",
+   "jury_questions": [
+    {
+     "de": "Erklären Sie, wie ein Enzym die Aktivierungsenergie senkt, und begründen Sie, warum das Gleichgewicht unverändert bleibt.",
+     "tr": "Bir enzimin aktivasyon enerjisini nasıl düşürdüğünü açıklayın ve dengenin neden değişmediğini gerekçelendirin."
+    },
+    {
+     "de": "Vergleichen Sie das Schlüssel-Schloss-Prinzip mit dem induced fit und begründen Sie, wie das Substrat in das aktive Zentrum gelangt.",
+     "tr": "Anahtar-kilit ilkesini induced fit ile karşılaştırın ve substratın aktif merkeze nasıl yerleştiğini gerekçelendirin."
+    },
+    {
+     "de": "Warum nennt man die Enzyme Biokatalysatoren, und was unterscheidet sie von Platin?",
+     "tr": "Enzimlere neden biyokatalizör denir ve onları platinden ayıran nedir?"
+    },
+    {
+     "de": "Weshalb wirkt ein Enzym nur auf ein bestimmtes Substrat, und wie heisst diese Eigenschaft?",
+     "tr": "Bir enzim neden yalnız belirli bir substrata etki eder ve bu özelliğin adı nedir?"
+    },
+    {
+     "de": "Warum schäumt Wasserstoffperoxid auf einer frischen Wunde?",
+     "tr": "Hidrojen peroksit taze yarada neden köpürür?"
+    },
+    {
+     "de": "Warum riecht eine volle Windel nach kurzer Zeit nach Ammoniak?",
+     "tr": "Dolu bir bebek bezi kısa sürede neden amonyak kokar?"
+    },
+    {
+     "de": "Erklären Sie die Wirkungsspezifität und vergleichen Sie sie mit der Substratspezifität.",
+     "tr": "Etki özgüllüğünü açıklayın ve substrat özgüllüğüyle karşılaştırın."
+    },
+    {
+     "de": "Inwiefern verrät die Endung -ase den Namen und die Aufgabe eines Enzyms? Erklären Sie das an der Urease.",
+     "tr": "-ase eki bir enzimin adını ve görevini ne bakımdan ele verir? Bunu üreaz üzerinden açıklayın."
+    }
+   ]
+  },
+  {
+   "id": "bd44f234-1b14-4d51-a46f-289df2e26bbc",
+   "subtopic_id": "bio-mol-02",
+   "term_de": "Enzyme II — Temperatur, pH und Hemmung",
+   "trap": "Sınavda en çok kaybedilen puan şurada: eğrinin iki kolu için TEK sebep yazmak. Yükseliş fizikseldir (daha çok çarpışma), düşüş yapısaldır (denatürasyon) — ikisi ayrı gerekçelenmezse cevap eksik sayılır. İkinci tuzak: «enzim ölür» demek; enzim canlı değildir, denatüre olur. Üçüncü tuzak: kompetitif olmayan inhibisyonda «substrat artırınca düzelir» demek — düzelmez, çünkü engelleyici o yer için yarışmıyor. | Merksatz: Hitze bricht die Form, Hemmung besetzt nur den Platz.",
+   "jury_questions": [
+    {
+     "de": "Erklären Sie die Optimumkurve der Temperatur und begründen Sie, warum Anstieg und Abfall verschiedene Ursachen haben.",
+     "tr": "Sıcaklığın optimum eğrisini açıklayın ve yükselişle düşüşün neden farklı sebepleri olduğunu gerekçelendirin."
+    },
+    {
+     "de": "Warum ist die Denaturierung irreversibel, und weshalb hilft Abkühlen nicht mehr?",
+     "tr": "Denatürasyon neden geri dönüşsüzdür ve soğutmak neden artık işe yaramaz?"
+    },
+    {
+     "de": "Vergleichen Sie die kompetitive und die nicht-kompetitive Hemmung und begründen Sie, warum mehr Substrat nur in einem Fall hilft.",
+     "tr": "Kompetitif ve kompetitif olmayan inhibisyonu karşılaştırın ve substrat artışının neden yalnız birinde işe yaradığını gerekçelendirin."
+    },
+    {
+     "de": "Weshalb hat Pepsin sein Optimum bei pH 2 und Trypsin bei pH 8, obwohl beide Proteine spalten?",
+     "tr": "İkisi de proteini parçaladığı hâlde pepsinin optimumu neden pH 2, tripsininki neden pH 8?"
+    },
+    {
+     "de": "Warum wird ein aufgeschnittener Apfel braun, mit Zitronensaft aber nicht?",
+     "tr": "Kesilmiş elma neden kararır, limon suyu sürülünce neden kararmaz?"
+    },
+    {
+     "de": "Warum behandelt man eine Methanolvergiftung ausgerechnet mit Alkohol?",
+     "tr": "Metanol zehirlenmesi neden tam da alkolle tedavi edilir?"
+    },
+    {
+     "de": "Inwiefern verändert eine kompetitive Hemmung den Km-Wert, und warum bleibt die maximale Geschwindigkeit gleich?",
+     "tr": "Kompetitif inhibisyon Km değerini ne bakımdan değiştirir ve azami hız neden aynı kalır?"
+    },
+    {
+     "de": "Begründen Sie, warum ein denaturiertes Enzym nicht «stirbt», und erklären Sie den Unterschied zur Hemmung.",
+     "tr": "Denatüre olmuş bir enzimin neden «ölmediğini» gerekçelendirin ve inhibisyondan farkını açıklayın."
+    },
+    {
+     "de": "Warum gilt die RGT-Regel nur unterhalb des Temperaturoptimums, und was geschieht oberhalb dieser Grenze?",
+     "tr": "RGT kuralı neden yalnız sıcaklık optimumunun altında geçerlidir ve bu sınırın üstünde ne olur?"
+    }
+   ]
+  },
+  {
+   "id": "9c741714-682f-4ec2-984e-9156f6461d5c",
+   "subtopic_id": "bio-mol-02",
+   "term_de": "der Cofaktor, das Coenzym und die prosthetische Gruppe",
+   "trap": "Der häufigste Fehler ist die Gleichsetzung von Cofaktor und Coenzym. Cofaktor ist der Oberbegriff; Coenzym ist nur der organische Teil davon. Zweite Falle: «locker gebunden» heisst nicht «unwichtig» — ohne das locker gebundene NAD⁺ läuft die Oxidation überhaupt nicht. Dritte Falle: Vitamine sind keine Energieträger. Sie liefern 0 kJ als Brennstoff und wirken trotzdem in Milligrammmengen, weil sie als Coenzym immer wieder verwendet werden. | Merksatz: Apo ist leer, Holo ist voll: locker heisst Coenzym, fest heisst prosthetische Gruppe.",
+   "jury_questions": [
+    {
+     "de": "Erklären Sie den Unterschied zwischen Apoenzym und Holoenzym und begründen Sie, warum das Apoenzym allein untätig bleibt.",
+     "tr": "Apoenzym ile Holoenzym arasındaki farkı açıklayın ve Apoenzym'in neden tek başına çalışmadığını gerekçelendirin."
+    },
+    {
+     "de": "Vergleichen Sie das Coenzym und die prosthetische Gruppe und erklären Sie, woran man den Unterschied erkennt.",
+     "tr": "Koenzim ile prostetik grubu karşılaştırın ve farkın neresinden anlaşıldığını açıklayın."
+    },
+    {
+     "de": "Nennen Sie zwei Metallionen als Cofaktoren und begründen Sie, warum ein Vitaminmangel die Enzymarbeit stört.",
+     "tr": "Kofaktör olarak iki metal iyonu söyleyin ve vitamin eksikliğinin enzim çalışmasını neden bozduğunu gerekçelendirin."
+    },
+    {
+     "de": "Warum spricht man beim NAD⁺ von einem Cosubstrat und nicht von einer festen Gruppe?",
+     "tr": "NAD⁺ için neden «ko-substrat» denir de «sıkı bağlı grup» denmez?"
+    },
+    {
+     "de": "Warum macht ein Vitaminmangel krank, obwohl Vitamine gar keine Energie liefern?",
+     "tr": "Vitaminler enerji vermediği hâlde eksiklikleri neden hasta eder?"
+    },
+    {
+     "de": "Warum steckt in fast jedem Multivitaminpräparat auch Zink und Eisen?",
+     "tr": "Neredeyse her multivitamin hapında neden çinko ve demir de bulunur?"
+    },
+    {
+     "de": "Erklären Sie, wie das Häm in der Katalase gebunden ist, und vergleichen Sie es mit dem NAD⁺.",
+     "tr": "Katalase'deki hemin nasıl bağlandığını açıklayın ve NAD⁺ ile karşılaştırın."
+    },
+    {
+     "de": "Begründen Sie, weshalb Coenzyme bei der Reaktion nicht verbraucht werden.",
+     "tr": "Koenzimlerin tepkimede neden tüketilmediğini gerekçelendirin."
+    }
+   ]
+  },
+  {
+   "id": "b15a9fcf-ce58-4407-9287-436d0cc47b1b",
+   "subtopic_id": "bio-mol-02",
+   "term_de": "die unkompetitive Hemmung, der Aktivator und die Enzymklassen",
+   "trap": "Die grösste Falle dieses Abschnitts ist sprachlich. unkompetitiv ist nicht die Verneinung von «kompetitiv» und nicht dasselbe wie nicht-kompetitiv. Wer im Sözlü «unkompetitiv, also nicht kompetitiv» sagt, verliert sofort Punkte. Zweite Falle: die Endung -ase sagt nur, dass es sich um ein Enzym handelt — die Klasse erkennt man am Reaktionstyp. Dritte Falle: «Kälte tötet Enzyme» ist falsch; Kälte bremst, Hitze zerstört. | Merksatz: Unkompetitiv heisst: der Hemmstoff wartet, bis das Substrat drin sitzt.",
+   "jury_questions": [
+    {
+     "de": "Vergleichen Sie die unkompetitive und die nicht-kompetitive Hemmung und begründen Sie, warum die deutschen Namen leicht verwechselt werden.",
+     "tr": "Unkompetitif ve kompetitif olmayan engellemeyi karşılaştırın ve Almanca adların neden kolayca karıştırıldığını gerekçelendirin."
+    },
+    {
+     "de": "Erklären Sie, was ein Aktivator ist, und vergleichen Sie ihn mit einem Hemmstoff.",
+     "tr": "Aktivatörün ne olduğunu açıklayın ve onu bir engelleyiciyle karşılaştırın."
+    },
+    {
+     "de": "Warum steigt die Geschwindigkeit ab einer bestimmten Substratkonzentration nicht weiter?",
+     "tr": "Belirli bir substrat derişiminden sonra hız neden artmaz?"
+    },
+    {
+     "de": "Nennen Sie den vollen Namen der Michaelis-Konstante und erklären Sie, was sie angibt.",
+     "tr": "Michaelis sabitinin tam adını söyleyin ve neyi gösterdiğini açıklayın."
+    },
+    {
+     "de": "Warum wirken Insektensprays und Nervengase auf dieselbe Stelle im Körper?",
+     "tr": "Böcek ilaçları ile sinir gazları vücutta neden aynı noktaya etki eder?"
+    },
+    {
+     "de": "Warum tötet Blausäure innerhalb von Minuten, obwohl genug Sauerstoff im Blut ist?",
+     "tr": "Kanda yeterli oksijen olduğu hâlde siyanür neden dakikalar içinde öldürür?"
+    },
+    {
+     "de": "Begründen Sie, weshalb Kälte ein Enzym nicht denaturiert, und vergleichen Sie die Kälte mit der Hitze.",
+     "tr": "Soğuğun bir enzimi neden denatüre etmediğini gerekçelendirin ve soğuğu ısıyla karşılaştırın."
+    },
+    {
+     "de": "Erklären Sie, warum Cyanid irreversibel hemmt, und nennen Sie ein zweites irreversibles Gift.",
+     "tr": "Siyanürün neden geri dönüşsüz engellediğini açıklayın ve ikinci bir geri dönüşsüz zehir söyleyin."
+    },
+    {
+     "de": "Nennen Sie die sechs Enzymklassen und begründen Sie, wonach diese Einteilung erfolgt.",
+     "tr": "Altı enzim sınıfını söyleyin ve bu ayrımın neye göre yapıldığını gerekçelendirin."
+    }
+   ]
+  },
+  {
+   "id": "130dc166-253d-4352-b384-e7532dab79dd",
+   "subtopic_id": "bio-mol-02",
+   "term_de": "das Coenzym, die Redoxreaktion und die Proteinstruktur der Enzyme",
+   "trap": "Erste Falle: «Kälte denaturiert Enzyme» — falsch. Kälte verlangsamt nur; nach dem Erwärmen arbeiten sie wieder. Zweite Falle: «Bei der Denaturierung wird die Aminosäurekette gespalten» — falsch. Die Primärstruktur bleibt, nur die Faltung geht verloren. Dritte Falle: NADH und NADPH vertauschen. NADH gehört zur Zellatmung, NADPH zur Fotosynthese. Vierte Falle: Cofaktor und Coenzym gleichsetzen; der Cofaktor ist der Oberbegriff, auch ein Metallion ist einer. | Merksatz: Kälte bremst Enzyme nur, Hitze zerstört sie — und NADH ist Atmung, NADPH Fotosynthese.",
+   "jury_questions": [
+    {
+     "de": "Erklären Sie die Begriffe Oxidation und Reduktion am Beispiel von NAD⁺ und begründen Sie, warum NAD⁺ nicht verbraucht wird.",
+     "tr": "Yükseltgenme ve indirgenme kavramlarını NAD⁺ örneğiyle açıklayın ve NAD⁺'nın neden tüketilmediğini gerekçelendirin."
+    },
+    {
+     "de": "Vergleichen Sie Coenzym und prosthetische Gruppe und begründen Sie die Zuordnung der Häm-Gruppe.",
+     "tr": "Koenzim ile prostetik grubu karşılaştırın ve hem grubunun hangisine ait olduğunu gerekçelendirin."
+    },
+    {
+     "de": "Erklären Sie den Verlauf der Enzymaktivität mit steigender Temperatur und begründen Sie beide Äste.",
+     "tr": "Artan sıcaklıkla enzim etkinliğinin seyrini açıklayın ve iki kolu da gerekçelendirin."
+    },
+    {
+     "de": "Warum kann ein gekochtes Enzym nach dem Abkühlen nicht mehr arbeiten?",
+     "tr": "Pişirilmiş bir enzim soğuduktan sonra neden artık çalışamaz?"
+    },
+    {
+     "de": "Warum wird das Eiweiss eines Eis beim Kochen fest und nie wieder flüssig?",
+     "tr": "Yumurtanın akı pişirilince neden katılaşır ve bir daha hiç sıvılaşmaz?"
+    },
+    {
+     "de": "Warum ist Cyanid so schnell tödlich, obwohl man weiter atmet?",
+     "tr": "Siyanür, kişi solumaya devam ettiği hâlde neden bu kadar çabuk öldürür?"
+    },
+    {
+     "de": "Welche Bindungen halten Alpha-Helix, Beta-Faltblatt und Tertiärstruktur zusammen?",
+     "tr": "Alpha-Helix, Beta-Faltblatt ve üçüncül yapıyı hangi bağlar bir arada tutar?"
+    },
+    {
+     "de": "Weshalb ist Cyanid so schnell tödlich?",
+     "tr": "Siyanür neden bu kadar çabuk öldürür?"
+    },
+    {
+     "de": "Welche Aufgabe hat das Peroxisom, und welches Enzym arbeitet dort?",
+     "tr": "Peroksizomun görevi nedir ve orada hangi enzim çalışır?"
+    }
+   ]
+  },
+  {
+   "id": "53f7871e-53b5-459e-be85-bb730fddb9a8",
+   "subtopic_id": "bio-mol-02",
+   "term_de": "Devir-Wiederholung I — Biomoleküle und Enzyme: korrigierte Fehler, Optimumkurve und offene Prüfungsaufgaben",
+   "trap": "Beş tuzak: (1) «Kolay kopan bağ» deme: nişastanın sindirilmesi enzimin α-bağına uymasıdır. (2) «Denatürasyon her zaman geri dönüşsüz» deme: çoğunlukla; küçük proteinlerde renatürasyon olur. (3) Optimum eğrisini simetrik çan gibi çizme: düşüş dik. (4) Yarışmalı ile allosteriği karıştırma: yarışmalıda çok substratla Vmax yine ulaşılır. (5) Sayıları kontrol et: katalaz saniyede milyonlarca H₂O₂ (ders kitabı ~40 milyon); %69 yalnız katalaz için geçerli. Not: data/kagit-hatalari.json'daki bu kalemin düzeltmesi (40 000) da yanlıştı — doğru değer milyonlardır.",
+   "jury_questions": [
+    {
+     "de": "Warum können wir Stärke verdauen, aber keine Cellulose, obwohl beide aus Glucose bestehen?",
+     "tr": "İkisi de glukozdan olduğu hâlde neden nişastayı sindirir de selülozu sindiremeyiz?"
+    },
+    {
+     "de": "Zeichnen Sie die Enzymaktivität in Abhängigkeit von der Temperatur und erklären Sie beide Äste.",
+     "tr": "Enzim aktivitesini sıcaklığa bağlı çizin ve iki kolu açıklayın."
+    },
+    {
+     "de": "Ist Denaturierung immer irreversibel? Begründen Sie mit der Primärstruktur.",
+     "tr": "Denatürasyon her zaman geri dönüşsüz müdür? Birincil yapıyla gerekçelendirin."
+    },
+    {
+     "de": "Woran erkennen Sie im Diagramm eine kompetitive Hemmung? (Kaynak: 2023a SF 10.2, gerçek görev)",
+     "tr": "Grafikte yarışmalı inhibisyonu neyden anlarsınız? (Kaynak: 2023a SF 10.2, gerçek görev)"
+    },
+    {
+     "de": "Warum ist Cellulose für den Menschen unverdaulich, obwohl sie aus Glucose besteht?",
+     "tr": "Selüloz glukozdan oluştuğu hâlde neden insan için sindirilemez?"
+    },
+    {
+     "de": "Was passiert mit einem menschlichen Enzym bei 70 °C, und warum ist das meist nicht umkehrbar?",
+     "tr": "70 °C'de bir insan enzimine ne olur ve bu neden çoğunlukla geri döndürülemez?"
+    },
+    {
+     "de": "Was ist ein Cofaktor, und wie unterscheiden sich Coenzym und prosthetische Gruppe?",
+     "tr": "Kofaktör nedir; koenzim ile prostetik grup nasıl ayrılır?"
+    },
+    {
+     "de": "Welche Enzyme verdauen Kohlenhydrate, Proteine und Fette? (Kaynak: 2022a GF 10.1, gerçek görev)",
+     "tr": "Karbonhidrat, protein ve yağı hangi enzimler sindirir? (Kaynak: 2022a GF 10.1, gerçek görev)"
+    },
+    {
+     "de": "Warum hilft Ethanol bei einer Methanolvergiftung?",
+     "tr": "Metanol zehirlenmesinde etanol neden yardımcı olur?"
+    },
+    {
+     "de": "Erklären Sie die Enzymwirkung allgemein, also Aktivierungsenergie und Schlüssel-Schloss-Prinzip. (Kaynak: ETH-Protokoll eth-2024-biologie-eth-a24-irem; UZH için yalnız sohbet biçimi)",
+     "tr": "Enzim etkisini genel olarak, yani aktivasyon enerjisi ve anahtar-kilit ilkesiyle açıklayın. (Kaynak: ETH tutanağı; UZH için yalnız sohbet biçimi)"
+    }
+   ]
+  },
+  {
+   "id": "4ca19c66-dcaf-4de3-a08b-078b260acb5e",
+   "subtopic_id": "chem-atom-01",
+   "term_de": "Atommodelle im Wandel — vom unteilbaren Teilchen zum Kern-Hülle-Modell",
+   "trap": "Der häufigste Fehler ist die Aussage, die Modelle seien nacheinander «falsch» und «richtig». Jedes Modell ist innerhalb seines Erklärungsbereichs brauchbar; das Kugelteilchenmodell erklärt Massenverhältnisse weiterhin korrekt. Ein zweiter Fehler ist die Behauptung, Rutherford habe das Elektron entdeckt. | Merksatz: Kugel, dann Kuchen, dann fast leerer Raum: jeder Schritt antwortet auf ein Experiment.",
+   "jury_questions": [
+    {
+     "de": "Weshalb musste Thomsons Rosinenkuchenmodell aufgegeben werden?",
+     "tr": "Thomson'ın üzümlü kek modeli neden terk edilmek zorunda kaldı?"
+    },
+    {
+     "de": "Welche Beobachtung im Streuversuch beweist, dass das Atom weitgehend leer ist?",
+     "tr": "Saçılma deneyindeki hangi gözlem atomun büyük ölçüde boş olduğunu kanıtlar?"
+    },
+    {
+     "de": "Was versteht man unter einem Kernbaustein, welche Sorten gibt es, und begründen Sie, weshalb das Neutron erst Jahrzehnte später nachgewiesen wurde.",
+     "tr": "Çekirdek yapı taşı ne demektir ve hangi türleri vardır?"
+    },
+    {
+     "de": "In welchem Sinn ist das Atom heute nicht mehr unteilbar, und warum nennt die Chemie es trotzdem ihr kleinstes Teilchen? Begründen Sie.",
+     "tr": "Atom bugün hangi anlamda artık bölünemez değildir?"
+    },
+    {
+     "de": "Warum verrät das Licht eines fernen Sterns, aus welchen Elementen er besteht?",
+     "tr": "Uzak bir yıldızın ışığı hangi elementlerden oluştuğunu neden ele verir?"
+    },
+    {
+     "de": "Warum leuchtet eine Leuchtreklame je nach Füllgas in einer anderen Farbe?",
+     "tr": "Bir neon tabela dolgu gazına göre neden başka renkte yanar?"
+    },
+    {
+     "de": "Welche Grenze hat auch das Kern-Hülle-Modell, und wie antwortet das Orbitalmodell darauf?",
+     "tr": "Çekirdek-kabuk modelinin de hangi sınırı vardır ve orbital modeli buna nasıl cevap verir?"
+    }
+   ]
+  },
+  {
+   "id": "02dbed40-037c-46d6-b317-d630f1a26636",
+   "subtopic_id": "chem-atom-01",
+   "term_de": "Das Orbitalmodell — Orbitale, Quantenzahlen und Besetzungsregeln",
+   "trap": "Zwei Fehler sind typisch. Erstens wird das Pauli-Prinzip als «zwei Elektronen pro Orbital» wiedergegeben; das ist nur die Folge, die Regel betrifft die Übereinstimmung aller vier Quantenzahlen. Zweitens werden bei Sauerstoff drei ungepaarte Elektronen gezeichnet, weil die Hundsche Regel über die Halbbesetzung hinaus angewendet wird. | Merksatz: Pauli begrenzt auf zwei, Hund füllt zuerst einzeln: s ist Kugel, p ist Hantel.",
+   "jury_questions": [
+    {
+     "de": "Was ist ein Orbital, und worin unterscheidet es sich von einer Bohrschen Bahn?",
+     "tr": "Orbital nedir ve Bohr yörüngesinden nerede ayrılır?"
+    },
+    {
+     "de": "Welche vier Quantenzahlen kennzeichnen ein Elektron, was legt jede fest, und begründen Sie, weshalb eine einzige Zahl nicht genügt.",
+     "tr": "Bir elektronu hangi dört kuantum sayısı belirler ve her biri neyi saptar?"
+    },
+    {
+     "de": "Formulieren Sie das Pauli-Prinzip und leiten Sie daraus die Kapazität eines Orbitals ab.",
+     "tr": "Pauli ilkesini söyleyin ve buradan bir orbitalin kapasitesini çıkarın."
+    },
+    {
+     "de": "Weshalb hat Sauerstoff zwei ungepaarte Elektronen, Stickstoff aber drei?",
+     "tr": "Oksijenin neden iki, azotun neden üç eşleşmemiş elektronu vardır?"
+    },
+    {
+     "de": "Warum bleibt ein Magnet an Eisen haften, an Kupfer aber nicht?",
+     "tr": "Bir mıknatıs demire yapışır da bakıra neden yapışmaz?"
+    },
+    {
+     "de": "Warum zeichnet man Elektronen heute als Wolke und nicht als Punkt auf einer Bahn?",
+     "tr": "Elektronlar neden bugün yörüngedeki bir nokta olarak değil bulut olarak çizilir?"
+    },
+    {
+     "de": "Wie viele d-Orbitale gibt es pro Schale, und begründen Sie daraus, warum die vierte Periode achtzehn Elemente umfasst.",
+     "tr": "Kabuk başına kaç d-orbitali vardır ve bunun periyodik sistem için sonucu nedir?"
+    }
+   ]
+  },
+  {
+   "id": "dd7b7c30-b22f-4831-85e4-067d161ceb88",
+   "subtopic_id": "chem-atom-01",
+   "term_de": "das Atommodell mit Kern und Hülle sowie das Schalenmodell",
+   "trap": "2n² kuralı bir kabuğun EN ÇOK kaç elektron alabileceğini söyler, kaç elektron aldığını değil. Argon'un M kabuğunda 18 değil 8 elektron vardır ve bu tamamen normaldir. Sınavda «M kabuğu doldu» demek yerine «dış kabukta sekiz elektron var» de. | Typischer Irrtum: «Bei Argon ist die M-Schale voll, weil sie acht Elektronen trägt.» — richtig: Nach 2n² fasst die M-Schale 18 Elektronen, bei Argon sind erst 8 davon besetzt. Die Schale ist also *nicht* voll; sie hat nur eine stabile Achterbesetzung nach aussen. Sage in der Prüfung darum «acht Aussenelektronen», nicht «volle Schale».",
+   "jury_questions": [
+    {
+     "de": "Beschreiben Sie den Aufbau eines Atoms aus Kern und Hülle und begründen Sie, warum das Atom nach aussen neutral ist.",
+     "tr": "Bir atomun çekirdek ve kabuktan oluşan yapısını betimleyin ve atomun dışarıya karşı neden nötr olduğunu gerekçelendirin."
+    },
+    {
+     "de": "Warum sitzt fast die ganze Masse eines Atoms im Kern, obwohl der Kern winzig ist?",
+     "tr": "Çekirdek bu kadar küçükken atom kütlesinin neredeyse tamamı neden çekirdektedir?"
+    },
+    {
+     "de": "Erklären Sie das Schalenmodell und begründen Sie die Regel 2n².",
+     "tr": "Kabuk modelini açıklayın ve 2n² kuralını gerekçelendirin."
+    },
+    {
+     "de": "Weshalb bestimmt die Ordnungszahl zugleich die Zahl der Protonen und der Elektronen?",
+     "tr": "Atom numarası neden hem proton hem de elektron sayısını birden belirler?"
+    },
+    {
+     "de": "Warum fühlt sich ein Tisch fest an, wenn das Atom fast leer ist?",
+     "tr": "Atom neredeyse boşsa masa neden katı gibi hissedilir?"
+    },
+    {
+     "de": "Warum färbt Kochsalz eine Gasflamme leuchtend gelb?",
+     "tr": "Yemek tuzu gaz alevini neden parlak sarıya boyar?"
+    },
+    {
+     "de": "Vergleichen Sie Proton, Neutron und Elektron nach Ladung, Masse und Ort und begründen Sie, warum nur das Elektron chemisch wirkt.",
+     "tr": "Proton, nötron ve elektronu yük, kütle ve yer bakımından karşılaştırın ve kimyasal olarak neden yalnız elektronun etkili olduğunu gerekçelendirin."
+    },
+    {
+     "de": "Inwiefern geht das Schalenmodell über das reine Kern-Hülle-Modell hinaus, und was gewinnt man dadurch?",
+     "tr": "Kabuk modeli, salt çekirdek-kabuk modelinin ötesine ne bakımdan geçer ve bununla ne kazanılır?"
+    }
+   ]
+  },
+  {
+   "id": "5f39d7b1-1a83-4fe2-96b1-9f52f481333d",
+   "subtopic_id": "chem-atom-01",
+   "term_de": "Vom Atommodell zur Bindung — Schalenmodell, Orbitalmodell und Valenzelektronen",
+   "trap": "Üç sık hata: (1) «2n²» bir kabuğun EN ÇOK alacağı elektron sayısıdır, doluluk değil — Argon'un M kabuğunda 8 elektron var. (2) «2, 6, 10, 14» sayıları bir orbital TİPİ içindir (Unterschale), kabuğun toplamı değil; kabuk 2n² alır. (3) Thomson yükü değil ÖZGÜL yükü (Ladung durch Masse) ölçtü; «Ladung gemessen» demek puan kaybettirir. Ayrıca: Kupfer 3d¹⁰ 4s¹ — d dolu, «fast voll» yanlış. | Merksatz: Merk dir: Modell → Grenze → Erweiterung; gebunden wird mit der Aussenschale.",
+   "jury_questions": [
+    {
+     "de": "Jüri-Thema Atommodelle im Wandel: Erklären Sie, warum man von Dalton über Thomson zu Rutherford kam.",
+     "tr": "Atom modellerinin değişimi: Dalton'dan Thomson'a, oradan Rutherford'a neden geçildiğini açıklayın."
+    },
+    {
+     "de": "Begründen Sie, weshalb Thomsons Rosinenkuchenmodell nach dem Streuversuch nicht mehr haltbar war.",
+     "tr": "Saçılma deneyinden sonra Thomson'un üzümlü kek modelinin neden savunulamaz olduğunu gerekçelendirin."
+    },
+    {
+     "de": "Vergleichen Sie das Schalenmodell mit dem Kern-Hülle-Modell: Was kommt jeweils neu hinzu?",
+     "tr": "Kabuk modelini çekirdek-kabuk modeliyle karşılaştırın: Her birinde yeni olan nedir?"
+    },
+    {
+     "de": "Erklären Sie, was bei Grundzustand, angeregtem Zustand und Emission mit einem Elektron geschieht.",
+     "tr": "Temel hâl, uyarılmış hâl ve emisyonda bir elektronun başına ne geldiğini açıklayın."
+    },
+    {
+     "de": "Wie haben sich die Atommodelle von Demokrit bis zum Orbitalmodell verändert, und warum?",
+     "tr": "Atom modelleri Demokrit’ten orbital modeline kadar nasıl ve neden değişti?"
+    },
+    {
+     "de": "Was ist ein Orbital, und warum zeichnet man heute Wolken statt Bahnen?",
+     "tr": "Orbital nedir ve bugün neden yörünge yerine bulutlar çiziyoruz?"
+    },
+    {
+     "de": "Wie bestimmen Sie ohne Periodensystem die Valenzelektronen von Schwefel und Kalium?",
+     "tr": "Periyodik tablo olmadan kükürt ve potasyumun değerlik elektronlarını nasıl bulursunuz?"
+    },
+    {
+     "de": "Weshalb ist ein Modell kein Abbild des Atoms? Begründen Sie mit einem Beispiel.",
+     "tr": "Bir model neden atomun birebir resmi değildir? Bir örnekle gerekçelendirin."
+    },
+    {
+     "de": "Warum war das Atom nach 1897 nicht mehr unteilbar? Nennen Sie die Beobachtung.",
+     "tr": "1897'den sonra atom neden bölünemez olmaktan çıktı? Gözlemi söyleyin."
+    },
+    {
+     "de": "Wie gross ist der Kern im Vergleich zum Atom, und was folgt daraus für den leeren Raum?",
+     "tr": "Çekirdek atoma göre ne kadar büyüktür ve bundan boş uzay için ne çıkar?"
+    },
+    {
+     "de": "Jüri-Thema Orbitalmodell: Erklären Sie, was ein Orbital ist und warum es keine Bahn ist.",
+     "tr": "Orbital modeli: Orbitalin ne olduğunu ve neden bir yörünge olmadığını açıklayın."
+    },
+    {
+     "de": "Vergleichen Sie s-Orbital und p-Orbital nach Form und Zahl der Elektronen.",
+     "tr": "s ve p orbitalini biçim ve elektron sayısı bakımından karşılaştırın."
+    },
+    {
+     "de": "Begründen Sie mit dem Pauli-Prinzip, warum ein Orbital nur zwei Elektronen fasst.",
+     "tr": "Pauli ilkesiyle bir orbitalin neden yalnız iki elektron aldığını gerekçelendirin."
+    },
+    {
+     "de": "Erklären Sie die Hundsche Regel am Beispiel Stickstoff und begründen Sie sie.",
+     "tr": "Hund kuralını azot örneğiyle açıklayın ve gerekçelendirin."
+    },
+    {
+     "de": "Weshalb ist die Zahl 2, 6, 10, 14 keine Zahl pro Schale? Begründen Sie.",
+     "tr": "2, 6, 10, 14 sayıları neden kabuk başına değildir? Gerekçelendirin."
+    },
+    {
+     "de": "Wie hängen Quantenzahlen und Orbitaltypen zusammen? Erklären Sie an der dritten Schale.",
+     "tr": "Kuantum sayıları ile orbital türleri nasıl ilişkilidir? Üçüncü kabukla açıklayın."
+    },
+    {
+     "de": "Weshalb zählen bei der Bindung nur die Valenzelektronen? Bestimmen Sie sie für Schwefel ohne Periodensystem.",
+     "tr": "Bağda neden yalnız değerlik elektronları sayılır? Kükürt için periyodik tablo olmadan belirleyin."
+    }
+   ]
+  },
+  {
+   "id": "921d14bd-0f9f-4ab2-8a9b-a1f65bcf8551",
+   "subtopic_id": "chem-stoff-01",
+   "term_de": "Reinstoff, Gemisch und Phase",
+   "trap": "Sınavda en çok puan kaybettiren nokta: «homojen» ile «tek maddeden oluşan» karıştırılıyor. Hava dört gazdan oluşur ama homojendir; süt tek bir sıvı gibi görünür ama heterojendir. Ölçüt madde sayısı ya da görünüş değil, faz sayısıdır. İkinci tuzak: «Lösung» sözcüğünü sıvı sanmak — Messing katı bir çözeltidir. | Merksatz: Zähle die Phasen: eine Phase heisst homogen, zwei oder mehr heissen heterogen.",
+   "jury_questions": [
+    {
+     "de": "Erklären Sie den Unterschied zwischen einem Reinstoff und einem Gemisch und begründen Sie ihn mit den Kennwerten.",
+     "tr": "Saf madde ile karışım arasındaki farkı açıklayın ve bunu sabit değerlerle gerekçelendirin."
+    },
+    {
+     "de": "Was ist eine Phase, und weshalb braucht man diesen Begriff überhaupt?",
+     "tr": "Faz nedir ve bu kavrama neden ihtiyaç duyulur?"
+    },
+    {
+     "de": "Vergleichen Sie ein homogenes und ein heterogenes Stoffsystem und erklären Sie den Unterschied mit dem Phasenbegriff.",
+     "tr": "Homojen ve heterojen madde sistemini karşılaştırın ve farkı faz kavramıyla açıklayın."
+    },
+    {
+     "de": "Warum ist Milch kein Reinstoff, obwohl sie gleichmässig weiss aussieht?",
+     "tr": "Süt her yeri aynı beyaz göründüğü hâlde neden saf madde değildir?"
+    },
+    {
+     "de": "Warum ist Mineralwasser kein Reinstoff, obwohl es völlig klar aussieht?",
+     "tr": "Maden suyu tamamen berrak göründüğü hâlde neden saf madde değildir?"
+    },
+    {
+     "de": "Warum trennt sich eine geschüttelte Salatsauce nach kurzer Zeit wieder?",
+     "tr": "Çalkalanmış salata sosu kısa süre sonra neden yeniden ayrışır?"
+    },
+    {
+     "de": "Woran erkennen Sie im Alltag, dass ein Stoffsystem heterogen ist?",
+     "tr": "Günlük hayatta bir madde sisteminin heterojen olduğunu neyden anlarsınız?"
+    },
+    {
+     "de": "Inwiefern hilft der Begriff der Phase beim Einteilen eines Gemisches?",
+     "tr": "Faz kavramı bir karışımı sınıflandırırken ne bakımdan yardımcı olur?"
+    },
+    {
+     "de": "Weshalb hat ein Reinstoff feste Kennwerte, ein Gemisch aber nicht?",
+     "tr": "Saf maddenin neden sabit değerleri var, karışımın neden yok?"
+    }
+   ]
+  },
+  {
+   "id": "31e1e6df-11c1-42c4-ad0b-6f585851719e",
+   "subtopic_id": "geo-meth-03",
+   "term_de": "Die Rotation — Tag, Nacht und Zeitzonen",
+   "trap": "Typischer Irrtum: «Die Sonne bewegt sich über den Himmel» — richtig: Nicht die Sonne bewegt sich, sondern wir. Erste Falle: die Drehrichtung — die Erde dreht von West nach Ost, deshalb geht die Sonne im Osten auf. Zweite Falle: Ortszeit und Zonenzeit sind verschieden. Die Schweiz benutzt MEZ. Der wahre Mittag ist in Genf rund zwölf Minuten später als in St. Gallen. Dritte Falle: die Corioliskraft lenkt auf der Nordhalbkugel nach rechts ab. Weil Luft in ein Tief hineinströmt, dreht der Wirbel trotzdem gegen den Uhrzeigersinn. Vierte Falle: die Datumsgrenze folgt nicht exakt dem 180. Meridian, …",
+   "jury_questions": [
+    {
+     "de": "Was bewirkt die Rotation der Erde, und was bewirkt sie ausdrücklich nicht?",
+     "tr": "Dünyanın dönmesi neye yol açar?"
+    },
+    {
+     "de": "In welche Richtung dreht sich die Erde, und woran erkennt man das?",
+     "tr": "Dünya hangi yöne döner, nereden anlaşılır?"
+    },
+    {
+     "de": "Wie viele Grad entsprechen einer Stunde, und leiten Sie die Zahl her.",
+     "tr": "Bir saat kaç dereceye denktir?"
+    },
+    {
+     "de": "Wie berechnen Sie den Zeitunterschied zweier Orte, und begründen Sie, welcher Ort voraus ist.",
+     "tr": "İki yerin saat farkını nasıl hesaplarsınız?"
+    },
+    {
+     "de": "Warum ist in New York Mittag, wenn in Zürich der Abend beginnt?",
+     "tr": "Zürih'te akşam başlarken New York'ta neden öğle vakti olur?"
+    },
+    {
+     "de": "Warum starten Raketen möglichst nahe am Äquator?",
+     "tr": "Roketler neden olabildiğince Ekvator'a yakın yerlerden fırlatılır?"
+    },
+    {
+     "de": "Warum ist der Sterntag kürzer als der Sonnentag?",
+     "tr": "Yıldız günü neden güneş gününden kısadır?"
+    },
+    {
+     "de": "Warum folgen Zeitzonengrenzen nicht den Meridianen?",
+     "tr": "Saat dilimi sınırları neden meridyenleri izlemez?"
+    }
+   ]
+  },
+  {
+   "id": "c695a1b1-fa75-47b2-9fb4-16f2617848f0",
+   "subtopic_id": "geo-meth-03",
+   "term_de": "Revolution und Achsneigung — Jahreszeiten, Polartag und Polarnacht",
+   "trap": "Typischer Irrtum: «Am Polarkreis dauert der Polartag ein halbes Jahr» — richtig: — am Polarkreis (66,5°) dauert er genau einen Tag, nämlich den 21. Juni; erst am Pol sind es rund sechs Monate. Dazwischen wächst er stetig an. Zweite Falle: Polartag heisst, die Sonne geht nicht unter — wer ihn als «die Sonne geht nicht auf» beschreibt, meint die Polarnacht. Dritte Falle: Auch während der Polarnacht ist es nicht durchgehend stockdunkel; die Dämmerung hellt den Horizont stundenlang auf. Vierte Falle: Der Zenitstand der Sonne erreicht nie Zürich — nördlich des Wendekreises steht die Sonne nie …",
+   "jury_questions": [
+    {
+     "de": "Wodurch entstehen die Jahreszeiten, und warum genügt die Achsneigung allein nicht als Antwort?",
+     "tr": "Mevsimler neyle oluşur?"
+    },
+    {
+     "de": "Warum erklärt die Entfernung zur Sonne die Jahreszeiten nicht?",
+     "tr": "Güneşe uzaklık mevsimleri neden açıklamaz?"
+    },
+    {
+     "de": "Was bewirkt ein steilerer Einstrahlungswinkel, und begründen Sie es mit der Fläche.",
+     "tr": "Daha dik ışın açısı neye yol açar?"
+    },
+    {
+     "de": "Wo liegen Wendekreise und Polarkreise, und leiten Sie beide Zahlen aus der Achsneigung her.",
+     "tr": "Dönenceler ve kutup daireleri nerede, neden orada?"
+    },
+    {
+     "de": "Warum ist es bei uns im Winter kalt, obwohl die Erde der Sonne dann am nächsten steht?",
+     "tr": "Yerküre güneşe en yakın konumdayken bizde kış neden soğuk olur?"
+    },
+    {
+     "de": "Warum ist mein Schatten am Mittag im Dezember dreimal so lang wie im Juni?",
+     "tr": "Gölgem aralıkta öğle vakti neden hazirandaki gölgemin üç katı uzunluktadır?"
+    },
+    {
+     "de": "Was versteht man unter Polartag und Polarnacht?",
+     "tr": "Kutup gündüzü ve gecesi nedir?"
+    },
+    {
+     "de": "Warum gibt es alle vier Jahre einen Schalttag, und was hätte sein Fehlen zur Folge?",
+     "tr": "Neden dört yılda bir artık gün var?"
+    }
+   ]
+  },
+  {
+   "id": "7004dc76-e26f-4749-8675-b9fc4f79456b",
+   "subtopic_id": "gesch-usa-01",
+   "term_de": "Die dreizehn Kolonien und der Konflikt mit der Metropole",
+   "trap": "Die Kolonisten wollten von Anfang an die Unabhängigkeit. — Falsch: Bis 1774 forderten sie ihre Rechte als Briten; aus dem Steuerkonflikt wurde erst dann ein Verfassungskonflikt über legitime Herrschaft. | Merksatz: Nicht die Höhe der Steuer entzündete den Streit, sondern die Frage, wer sie beschliessen darf.",
+   "jury_questions": [
+    {
+     "de": "Erklären Sie, warum aus einem Steuerstreit ein Verfassungskonflikt wurde.",
+     "tr": "Bir vergi anlaşmazlığının neden anayasa çatışmasına dönüştüğünü açıklayın."
+    },
+    {
+     "de": "Was bedeutet «No taxation without representation», und warum ging es dabei um Legitimität?",
+     "tr": "«Temsil yoksa vergi de yok» ne demektir ve burada neden meşruiyet söz konusudur?"
+    },
+    {
+     "de": "Vergleichen Sie die Lage der Kolonien vor und nach 1763 und begründen Sie den Umschwung.",
+     "tr": "Kolonilerin 1763 öncesi ve sonrası durumunu karşılaştırın ve dönüşü gerekçelendirin."
+    },
+    {
+     "de": "Warum beruhigte die Senkung der Zölle 1770 die Kolonisten nicht?",
+     "tr": "1770'te gümrüklerin düşürülmesi kolonicileri neden yatıştırmadı?"
+    },
+    {
+     "de": "Warum ärgert eine kleine Rechnung, über die man nicht mitentscheiden durfte, mehr als eine grosse, die man selbst beschlossen hat?",
+     "tr": "Kendisi karar vermediği küçük bir hesap, insanı kendi kararlaştırdığı büyük bir hesaptan neden daha çok kızdırır?"
+    },
+    {
+     "de": "Warum brachte der Sieg über Frankreich 1763 den Kolonien Streit statt Dank?",
+     "tr": "1763'te Fransa'ya karşı kazanılan zafer kolonilere neden minnet değil kavga getirdi?"
+    },
+    {
+     "de": "Warum beendete die Senkung der Zölle 1770 den Protest nicht?",
+     "tr": "1770'te gümrüklerin düşürülmesi protestoyu neden bitirmedi?"
+    },
+    {
+     "de": "Inwiefern ist der Streit um das Verfahren auch der Kern des Konflikts von 1789?",
+     "tr": "Usul çekişmesi 1789 çatışmasının da çekirdeği olarak ne bakımdan görülür?"
+    }
+   ]
+  },
+  {
+   "id": "6a79701d-55f8-4064-abcc-0b5f4a25ca2c",
+   "subtopic_id": "gesch-usa-01",
+   "term_de": "Die Kolonialgesellschaft Nordamerikas — Neuengland, der Süden und die Selbstverwaltung",
+   "trap": "Merksatz: Dikkat et: Nicht Armut, sondern die Frage «wer entscheidet über unser Geld» trieb die Kolonien in den Konflikt.",
+   "jury_questions": [
+    {
+     "de": "Vergleichen Sie Neuengland und den Süden und begründen Sie die Unterschiede.",
+     "tr": "Neuengland ile Güney'i karşılaştırın ve farkları gerekçelendirin."
+    },
+    {
+     "de": "Erklären Sie, warum das Kolonialparlament für den späteren Konflikt so wichtig war.",
+     "tr": "Koloni meclisinin sonraki çatışma için neden bu kadar önemli olduğunu açıklayın."
+    },
+    {
+     "de": "Begründen Sie, welchen Zweck die Navigationsakte aus Londoner Sicht erfüllte.",
+     "tr": "Seyrüsefer Yasası'nın Londra açısından hangi amaca hizmet ettiğini gerekçelendirin."
+    },
+    {
+     "de": "Zeigen Sie auf, wie Lockes Naturrecht zum Widerstandsrecht führt.",
+     "tr": "Locke'un doğal hukuk öğretisinin direnme hakkına nasıl vardığını gösterin."
+    },
+    {
+     "de": "Warum wurden Norden und Süden so verschieden, obwohl beide von Engländern gegründet wurden?",
+     "tr": "Kuzey ile Güney, ikisi de İngilizler tarafından kurulduğu hâlde neden bu kadar farklılaştı?"
+    },
+    {
+     "de": "Warum war es für London gefährlich, dass die Kolonialparlamente das Geld bewilligten?",
+     "tr": "Koloni meclislerinin parayı onaylaması Londra için neden tehlikeliydi?"
+    },
+    {
+     "de": "Beurteilen Sie, ob wirtschaftliche Not die Kolonien in den Konflikt trieb.",
+     "tr": "Kolonileri çatışmaya ekonomik sıkıntının sürükleyip sürüklemediğini değerlendirin."
+    },
+    {
+     "de": "Erklären Sie den Zusammenhang zwischen Gouverneur, Parlament und Steuerbewilligung.",
+     "tr": "Vali, meclis ve vergi onayı arasındaki bağlantıyı açıklayın."
+    },
+    {
+     "de": "Begründen Sie, warum die Puritaner gerade nach Neuengland auswanderten.",
+     "tr": "Püritenlerin neden özellikle Neuengland'a göç ettiğini gerekçelendirin."
+    }
+   ]
+  },
+  {
+   "id": "88ac9db2-ee42-46cf-88b1-7ef1b16c26d8",
+   "subtopic_id": "gesch-usa-01",
+   "term_de": "Von der Proklamationslinie zum Krieg — Gesetze, Orte und Menschen 1763–1781",
+   "trap": "Merksatz: Dikkat et: Nicht ein einziges Gesetz, sondern ihre Kette machte aus Steuerstreit einen Krieg.",
+   "jury_questions": [
+    {
+     "de": "Nennen Sie die britischen Gesetze von 1763 bis 1774 und erklären Sie jeweils die koloniale Reaktion.",
+     "tr": "1763–1774 arası İngiliz yasalarını sayın ve her birine koloni tepkisini açıklayın."
+    },
+    {
+     "de": "Begründen Sie, warum gerade das Stempelgesetz die Kolonien zusammenführte.",
+     "tr": "Kolonileri özellikle Damga Yasası'nın neden birleştirdiğini gerekçelendirin."
+    },
+    {
+     "de": "Erklären Sie die Bedeutung des 19. April 1775 für den Verlauf des Konflikts.",
+     "tr": "19 Nisan 1775'in çatışmanın seyri açısından önemini açıklayın."
+    },
+    {
+     "de": "Vergleichen Sie die Sicht Londons und die der Kolonisten auf die Zwangsgesetze.",
+     "tr": "Zorlama Yasaları'na Londra'nın ve kolonicilerin bakışını karşılaştırın."
+    },
+    {
+     "de": "Warum traf das Stempelgesetz von 1765 gerade die Berufe, die Meinungen machen?",
+     "tr": "1765 Damga Yasası neden tam da kamuoyu yapan meslekleri vurdu?"
+    },
+    {
+     "de": "Warum begann der Krieg am 19. April 1775 in zwei kleinen Dörfern und nicht in Boston?",
+     "tr": "Savaş 19 Nisan 1775'te neden Boston'da değil iki küçük köyde başladı?"
+    },
+    {
+     "de": "Beurteilen Sie die Rolle Frankreichs für den Ausgang des Krieges.",
+     "tr": "Savaşın sonucu açısından Fransa'nın rolünü değerlendirin."
+    },
+    {
+     "de": "Zeigen Sie auf, warum die Loyalisten für das Bild der Revolution wichtig sind.",
+     "tr": "Loyalistlerin devrimin resmi açısından neden önemli olduğunu gösterin."
+    },
+    {
+     "de": "Erklären Sie, was Minutemen und Miliz von einem stehenden Heer unterscheidet.",
+     "tr": "Minutemen ve milisi daimî ordudan neyin ayırdığını açıklayın."
+    }
+   ]
+  },
+  {
+   "id": "2631be34-49f8-4fae-bbe8-ee204b37d815",
+   "subtopic_id": "gesch-usa-01",
+   "term_de": "Unabhängigkeitserklärung und Unabhängigkeitskrieg",
+   "trap": "Merksatz: Erst das Prinzip aufstellen, dann seine Verletzung beweisen — so wird Trennung zum Recht.",
+   "jury_questions": [
+    {
+     "de": "Erklären Sie den Aufbau der Unabhängigkeitserklärung und begründen Sie die Reihenfolge der Teile.",
+     "tr": "Bağımsızlık Bildirisi'nin yapısını açıklayın ve bölümlerin sırasını gerekçelendirin."
+    },
+    {
+     "de": "Warum gilt Saratoga als Wendepunkt, obwohl es militärisch nicht die grösste Schlacht war?",
+     "tr": "Saratoga askerî olarak en büyük muharebe olmadığı hâlde neden dönüm noktası sayılır?"
+    },
+    {
+     "de": "Welche Rolle spielte Frankreich, und wie veränderte sein Eintritt den Charakter des Krieges?",
+     "tr": "Fransa ne rol oynadı ve savaşa girişi savaşın niteliğini nasıl değiştirdi?"
+    },
+    {
+     "de": "Vergleichen Sie den Krieg vor und nach dem Eintritt Frankreichs 1778.",
+     "tr": "Savaşı, Fransa'nın 1778'de girişinden önce ve sonra karşılaştırın."
+    },
+    {
+     "de": "Warum feiern die USA den 4. Juli und nicht den Tag des Sieges bei Yorktown?",
+     "tr": "ABD neden Yorktown zaferinin gününü değil 4 Temmuz'u kutluyor?"
+    },
+    {
+     "de": "Warum konnte ein Heer ohne eigene Flotte den Krieg trotzdem gewinnen?",
+     "tr": "Kendi donanması olmayan bir ordu savaşı yine de nasıl kazanabildi?"
+    },
+    {
+     "de": "Warum war Yorktown ein Sieg zur See, der an Land entschieden wurde?",
+     "tr": "Yorktown neden karada karara bağlanan bir deniz zaferiydi?"
+    },
+    {
+     "de": "Inwiefern wirkt der Satz über die Zustimmung der Regierten bis 1789 nach?",
+     "tr": "Yönetilenlerin rızası cümlesi 1789'a kadar ne bakımdan etkisini sürdürür?"
+    }
+   ]
+  },
+  {
+   "id": "db152b5c-d836-4b3d-b301-05998ccf1a00",
+   "subtopic_id": "gesch-usa-01",
+   "term_de": "Von der Unabhängigkeit zur Monroedoktrin — die USA 1783 bis 1823",
+   "trap": "Merksatz: Dikkat et: 1823 war «Amerika den Amerikanern» eine Ankündigung ohne Flotte, kein Machtwort.",
+   "jury_questions": [
+    {
+     "de": "Erklären Sie die drei Aussagen der Monroedoktrin und begründen Sie ihren Anlass.",
+     "tr": "Monroe Doktrini'nin üç ifadesini açıklayın ve vesilesini gerekçelendirin."
+    },
+    {
+     "de": "Vergleichen Sie Anspruch und tatsächliche Macht der USA im Jahr 1823.",
+     "tr": "1823'te ABD'nin iddiasını ve fiilî gücünü karşılaştırın."
+    },
+    {
+     "de": "Begründen Sie, warum Napoleon Louisiana verkaufte.",
+     "tr": "Napolyon'un Louisiana'yı neden sattığını gerekçelendirin."
+    },
+    {
+     "de": "Beurteilen Sie die Westexpansion aus zwei verschiedenen Blickwinkeln.",
+     "tr": "Batıya genişlemeyi iki farklı bakış açısından değerlendirin."
+    },
+    {
+     "de": "Warum konnten die USA 1823 ganz Amerika für sich beanspruchen, obwohl sie dafür keine Flotte hatten?",
+     "tr": "ABD 1823'te bunun için donanması olmadığı hâlde bütün Amerika'yı nasıl kendine mal edebildi?"
+    },
+    {
+     "de": "Warum bedeutete jeder friedliche Landkauf der USA für die Indianer trotzdem Vertreibung?",
+     "tr": "ABD'nin her barışçıl toprak alımı yerliler için neden yine de sürgün demekti?"
+    },
+    {
+     "de": "Zeigen Sie auf, wie Isolationismus und Führungsanspruch zusammenpassen.",
+     "tr": "İzolasyonizm ile önderlik iddiasının nasıl bir arada durduğunu gösterin."
+    },
+    {
+     "de": "Erklären Sie den Zusammenhang zwischen der Heiligen Allianz und der Monroedoktrin.",
+     "tr": "Kutsal İttifak ile Monroe Doktrini arasındaki bağlantıyı açıklayın."
+    },
+    {
+     "de": "Begründen Sie, warum Washingtons Abschiedsrede von 1796 bis 1823 nachwirkte.",
+     "tr": "Washington'ın 1796 veda konuşmasının 1823'e kadar neden etkisini sürdürdüğünü gerekçelendirin."
+    }
+   ]
+  },
+  {
+   "id": "5e4cd12d-f298-4b66-874e-ed4d9556679f",
+   "subtopic_id": "gesch-usa-01",
+   "term_de": "Ergänzung Amerika 1607–1823 — vom Kolonialkonflikt zur Monroedoktrin im Prüfungsgespräch",
+   "trap": "Die Falle: «Die Kolonisten wollten keine Steuern zahlen.» Richtig ist: Es ging um Vertretung, also um Legitimität. | Typischer Irrtum: «1773 erlaubte der Teegesetz der Ostindien-Kompanie, Tee direkt und billiger zu verkaufen.» — richtig: 1773 erlaubte das Teegesetz der Ostindien-Kompanie, Tee direkt und billiger zu verkaufen. | Typischer Irrtum: «Er richtete sich gegen das Verfahren, denn die Kolonien sassen im Londoner Parlament nicht.» — richtig: Er richtete sich gegen das Verfahren, denn die Kolonien hatten im Londoner Parlament keine Sitze.",
+   "jury_questions": [
+    {
+     "de": "Erklären Sie die Kette von 1607 bis 1823 als Ursache, Ereignis und Folge, und begründen Sie das.",
+     "tr": "1607'den 1823'e uzanan zinciri neden, olay ve sonuç olarak açıklayın ve bunu gerekçelendirin."
+    },
+    {
+     "de": "Warum wurde aus einem Steuerstreit ein Verfassungskonflikt? Begründen Sie.",
+     "tr": "Bir vergi anlaşmazlığı neden anayasa çatışmasına dönüştü? Gerekçelendirin."
+    },
+    {
+     "de": "Vergleichen Sie die Lage der Kolonien vor 1763 mit der Lage nach 1765.",
+     "tr": "Sömürgelerin 1763 öncesi durumunu 1765 sonrasıyla karşılaştırın."
+    },
+    {
+     "de": "Beurteilen Sie, ob die Amerikaner den Unabhängigkeitskrieg allein gewonnen haben.",
+     "tr": "Amerikalıların bağımsızlık savaşını tek başlarına kazanıp kazanmadığını değerlendirin."
+    },
+    {
+     "de": "Warum rebellierten die dreizehn Kolonien gegen Grossbritannien, obwohl es ihnen wirtschaftlich gar nicht schlecht ging? Erklären Sie den Konflikt mit der Metropole.",
+     "tr": "On üç koloni, ekonomik olarak kötü durumda olmadığı halde neden İngiltere'ye karşı ayaklandı? Ana ülkeyle çatışmayı açıklayın."
+    },
+    {
+     "de": "Die dreizehn Kolonien in Nordamerika bildeten vor 1763 keine einheitliche Gesellschaft. Beschreiben Sie ihren Aufbau und erklären Sie, warum gerade diese Gesellschaft später in den Konflikt mit London geriet.",
+     "tr": "On üç koloni 1763'ten önce tek tip bir toplum değildi. Yapılarını anlatın ve tam da bu toplumun neden sonradan Londra ile çatışmaya girdiğini açıklayın."
+    },
+    {
+     "de": "Erklären Sie, wie es von der Proklamationslinie 1763 über die britischen Gesetze und den Widerstand der Kolonisten zum Krieg und zum Sieg von Yorktown 1781 kam.",
+     "tr": "1763'teki Proklamasyon Çizgisi'nden İngiliz yasalarına ve sömürgecilerin direnişine, oradan da savaşa ve 1781'deki Yorktown zaferine nasıl gelindiğini açıklayın."
+    },
+    {
+     "de": "Erklären Sie den Aufbau der Unabhängigkeitserklärung, begründen Sie die Reihenfolge der Teile und zeigen Sie, wie der Krieg bis 1783 zur Unabhängigkeit der USA führte.",
+     "tr": "Bağımsızlık Bildirgesi'nin yapısını açıklayın, bölümlerin sırasını gerekçelendirin ve savaşın 1783'e kadar ABD'nin bağımsızlığına nasıl yol açtığını gösterin."
+    },
+    {
+     "de": "Erklären Sie, wie die USA zwischen 1783 und 1823 ihren Platz in der Welt bestimmten, und ordnen Sie die Monroedoktrin von 1823 ein.",
+     "tr": "1783 ile 1823 arasında ABD'nin dünyadaki yerini nasıl belirlediğini açıklayın ve 1823 tarihli Monroe Doktrini'ni tarihsel olarak yerine oturtun."
+    },
+    {
+     "de": "Erklären Sie die Entwicklung von den dreizehn Kolonien bis zur Monroedoktrin als Kette von Ursache, Ereignis und Folge.",
+     "tr": "On üç sömürgeden Monroe Doktrini'ne kadar olan gelişmeyi neden, olay ve sonuç zinciri olarak açıklayın."
+    },
+    {
+     "de": "Beurteilen Sie, warum die Unabhängigkeitserklärung von 1776 und die Monroedoktrin von 1823 zusammengehören.",
+     "tr": "1776 Bağımsızlık Bildirgesi ile 1823 Monroe Doktrini'nin neden birbirine ait olduğunu değerlendirin."
+    },
+    {
+     "de": "Zeigen Sie auf, wie die Unabhängigkeitserklärung an Lockes Naturrecht anknüpft und wo sie davon abweicht, und begründen Sie das.",
+     "tr": "Bağımsızlık Bildirgesi'nin Locke'un doğal hukukuna nasıl bağlandığını ve nerede ondan ayrıldığını gösterin ve bunu gerekçelendirin."
+    },
+    {
+     "de": "Erklären Sie den Zusammenhang zwischen Isolationismus und Monroedoktrin, und begründen Sie das.",
+     "tr": "İzolasyonculuk ile Monroe Doktrini arasındaki bağlantıyı açıklayın ve bunu gerekçelendirin."
+    },
+    {
+     "de": "Beurteilen Sie die Westexpansion bis 1823 aus Sicht der Siedler und der Indianer.",
+     "tr": "1823'e kadarki batıya yayılmayı yerleşimcilerin ve Kızılderililerin açısından değerlendirin."
+    }
+   ]
+  }
+ ]
+}

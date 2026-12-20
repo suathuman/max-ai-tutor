@@ -1,0 +1,6 @@
+Max: Guten Tag. Unser Thema ist Element und Isotope. Erklären Sie bitte, was ein Element ausmacht und was Isotope sind.
+Suat: Sehr gerne. Zunächst möchte ich den Begriff Element definieren. Ein Element ist ein Stoff, der aus gleichen Molekülen besteht, zum Beispiel Wasser. Isotope sind dann Atome, die sich in der Anzahl der Elektronen unterscheiden. Daraus folgt, dass Isotope unterschiedlich geladen sind. Zusammenfassend kann man sagen: Isotope sind geladene Varianten eines Elements.
+Max: Mhm. Warum verhalten sich Isotope chemisch praktisch gleich?
+Suat: Das ist eine interessante Frage. Meiner Ansicht nach liegt das daran, dass sie die gleiche Masse haben. Wenn die Masse gleich ist, dann reagieren die Stoffe auch gleich. Ein Beispiel dafür ist Kohlenstoff, der immer gleich schwer ist.
+Max: Im Periodensystem steht für Chlor 35,45 u. Wie kommt dieser Wert zustande?
+Suat: Dieser Wert entsteht durch eine Messung im Labor. Man wiegt ein einzelnes Chloratom, und das Ergebnis ist 35,45. Daher steht dieser Wert im Periodensystem.

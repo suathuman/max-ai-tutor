@@ -1,0 +1,183 @@
+/* ============================================================
+   MAX — design tokens
+   Two faces, one hue family:
+     PAPIER   (:root)                  warm paper, all screens
+     ESPRESSO ([data-surface='call'])  dimmed, the call screen only
+   Never hardcode a hex outside this file.
+   ============================================================ */
+
+:root {
+  /* ── PAPIER — gündüz yüzü ───────────────────────────────── */
+  --backdrop:        #E4DFD4;
+  --ground:          #EFEAE0;
+  --surface:         #F6F2EA;
+  --surface-raised:  #FBF8F2;   /* lighter than ground → reads as raised */
+  --hairline:        #D2CCBE;
+
+  --ink:             #1E1C18;   /* 14.19:1 */
+  --ink-muted:       #6A6459;   /*  4.89:1 — dimmest legal text */
+  --ink-faint:       #A39C8E;   /*  2.27:1 — STRUCTURAL ONLY, never text */
+
+  /* Fill / stroke only. Never a text colour. See §1 problem 2. */
+  --max:             #694517;   /*  7.11:1 · greyscale  78 */
+  --you:             #3C8C95;   /*  3.26:1 · greyscale 128 */
+  --max-dim:         #A08A63;
+  --you-dim:         #8FB2B6;
+
+  --sever:           #96331F;   /*  6.28:1 — frame/icon, label stays --ink */
+  --selection:       #CFE3E4;   /* --ink on this = 12.77:1 */
+
+  /* Trace opacity — differs per face, see §4.3 */
+  --ghost-opacity:   0.32;
+  --stack-opacity:   1;
+
+  color-scheme: light;
+
+  /* ── type / space / motion — unchanged ──────────────────── */
+  --font-sans: var(--font-display), -apple-system, BlinkMacSystemFont,
+               'Segoe UI', sans-serif;
+  --font-mono: var(--font-data), ui-monospace, 'SF Mono', Menlo, monospace;
+
+  --t-display: 2.25rem;  --t-title: 1.5rem;  --t-body: 1rem;
+  --t-label: 0.8125rem;  --t-micro: 0.6875rem;
+  --lh-tight: 1.10;      --lh-snug: 1.35;    --lh-normal: 1.55;
+  --track-label: 0.06em; --track-tight: -0.02em;
+
+  --s-1: 0.25rem; --s-2: 0.5rem; --s-3: 0.75rem; --s-4: 1rem;
+  --s-6: 1.5rem;  --s-8: 2rem;   --s-12: 3rem;   --s-16: 4rem;
+
+  --r-1: 1px; --r-2: 2px; --r-3: 4px;
+
+  --ease: cubic-bezier(0.22, 1, 0.36, 1);
+  --ease-in: cubic-bezier(0.4, 0, 1, 1);
+  --d-instant: 90ms; --d-fast: 180ms; --d-base: 240ms;
+  --d-slow: 320ms;   --d-signature: 380ms;
+
+  --backdrop-frame: #E4DFD4;
+  --frame-w: 402px; --frame-h: 874px; --frame-r: 40px;
+  --chrome-h: 44px; --gutter: var(--s-4);
+}
+
+/* ── ESPRESSO — konuşma yüzü. /call ekranı, başka hiçbir yer. ──
+   Same warm hue family, dimmed register. Not a theme switch. */
+[data-surface='call'] {
+  --ground:          #14100D;
+  --surface:         #1D1813;
+  --surface-raised:  #26201A;
+  --hairline:        #332B23;
+
+  --ink:             #EDE7DE;   /* 15.40:1 */
+  --ink-muted:       #8A8177;   /*  4.94:1 */
+  --ink-faint:       #544D44;   /*  2.27:1 — structural only */
+
+  --max:             #B5853A;   /*  5.75:1 · greyscale 140 */
+  --you:             #97CEC4;   /* 10.76:1 · greyscale 194 */
+  --max-dim:         #79582A;
+  --you-dim:         #5C8079;
+
+  --sever:           #BE5540;   /*  4.11:1 — frame/icon only */
+  --selection:       #33291D;
+
+  --ghost-opacity:   0.20;
+  --stack-opacity:   1;
+
+  color-scheme: dark;
+}
+
+*, *::before, *::after { box-sizing: border-box; }
+
+html {
+  background: var(--backdrop);
+  -webkit-text-size-adjust: 100%;
+  overflow-wrap: break-word;
+}
+
+body {
+  margin: 0;
+  background: var(--backdrop);
+  color: var(--ink);
+  font-family: var(--font-sans);
+  font-size: var(--t-body);
+  line-height: var(--lh-normal);
+  text-rendering: optimizeLegibility;
+  overscroll-behavior: none;
+  /* NO -webkit-font-smoothing here. See §4.1 — it thins dark-on-light
+     text on macOS. It is applied only on the dark call face below. */
+}
+
+[data-surface='call'] {
+  -webkit-font-smoothing: antialiased;
+  -moz-osx-font-smoothing: grayscale;
+}
+
+.mono, [data-numeric] {
+  font-family: var(--font-mono);
+  font-variant-numeric: tabular-nums;
+  font-feature-settings: 'tnum' 1;
+}
+
+.label {
+  font-family: var(--font-mono);
+  font-size: var(--t-label);
+  letter-spacing: var(--track-label);
+  color: var(--ink-muted);
+}
+.label:lang(de), .label:lang(en) { text-transform: uppercase; }
+.label:lang(tr) { text-transform: none; letter-spacing: 0.04em; }
+
+.micro {
+  font-family: var(--font-mono);
+  font-size: var(--t-micro);
+  letter-spacing: var(--track-label);
+  color: var(--ink-muted);
+}
+
+::selection { background: var(--selection); color: var(--ink); }
+::-moz-selection { background: var(--selection); color: var(--ink); }
+:root { caret-color: var(--you); }
+::placeholder { color: var(--ink-muted); opacity: 1; }
+
+:where(a, button, [role='button'], input, select, textarea,
+       [tabindex]:not([tabindex='-1'])):focus-visible {
+  outline: 2px solid var(--sever);
+  outline-offset: 2px;
+  border-radius: var(--r-2);
+}
+:focus:not(:focus-visible) { outline: none; }
+
+.sr-only {
+  position: absolute; width: 1px; height: 1px;
+  padding: 0; margin: -1px; overflow: hidden;
+  clip-path: inset(50%); white-space: nowrap; border: 0;
+}
+
+.safe-b { padding-bottom: max(var(--s-6), env(safe-area-inset-bottom)); }
+.safe-t { padding-top: max(var(--s-4), env(safe-area-inset-top)); }
+
+/* Physical 1px hairline — on light grounds a 2-device-pixel line reads
+   noticeably heavier than on dark. This matters more here than before. */
+.hairline-t { border-top: 1px solid var(--hairline); }
+@media (min-resolution: 2dppx) { .hairline-t { border-top-width: 0.5px; } }
+
+@media (prefers-reduced-motion: reduce) {
+  :root {
+    --d-instant: 0ms; --d-fast: 0ms; --d-base: 0ms;
+    --d-slow: 0ms; --d-signature: 0ms;
+  }
+  *, *::before, *::after {
+    animation-duration: 0.01ms !important;
+    animation-iteration-count: 1 !important;
+    transition-duration: 0.01ms !important;
+    scroll-behavior: auto !important;
+  }
+}
+
+@media (prefers-contrast: more) {
+  :root { --ink-muted: #514C43; --hairline: #B8B1A1; }
+  [data-surface='call'] { --ink-muted: #9AA3A0; --hairline: #3A4245; }
+}
+
+@media (forced-colors: active) {
+  :root { --hairline: CanvasText; }
+  .sb__fill, .sb__band { forced-color-adjust: none; }
+}

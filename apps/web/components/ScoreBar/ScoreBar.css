@@ -1,0 +1,149 @@
+/* MAX — ScoreBar  (DESIGN-BRIEF.md §K3, §C2, §D) */
+
+.sb {
+  display: grid;
+  grid-template-columns: minmax(6.5rem, 9rem) 1fr auto;
+  align-items: center;
+  gap: var(--s-3);
+  min-height: 2rem;
+}
+
+/* Kök neden bulundu (2026-08-02, kullanıcı bildirdi): ellipsis uzun
+   Almanca/hata-sınıfı etiketlerini okunmaz kılıyordu ("FLUSS (Akı…").
+   Bir ölçüm okunamıyorsa işe yaramaz — kesmek yerine iki satıra sarılıyor. */
+.sb__label {
+  color: var(--ink-muted);
+  white-space: normal;
+  overflow-wrap: break-word;
+  line-height: 1.25;
+}
+
+/* ---------- rail ------------------------------------------------- */
+
+.sb__rail {
+  position: relative;
+  height: 6px;
+  background: var(--surface-raised);
+  border-radius: var(--r-1);
+  overflow: hidden;
+}
+
+/* Target band: the expected range for this user's level.
+   Inside it = on target. This is the whole point of the component. */
+.sb__band {
+  position: absolute;
+  inset-block: 0;
+  background: color-mix(in oklab, var(--ink-faint) 22%, transparent);
+}
+
+.sb__fill {
+  position: absolute;
+  inset-block: 0;
+  left: 0;
+  background: var(--you);
+  border-radius: var(--r-1);
+  transition: width var(--d-slow) var(--ease);
+}
+
+.sb[data-variant='error'] .sb__fill {
+  /* Error categories use Max's warm ochre, never red.
+     Red is reserved for --sever: hang up, delete data. */
+  background: var(--max);
+}
+
+/* 7-session rolling average */
+.sb__tick {
+  position: absolute;
+  inset-block: -2px;
+  width: 1px;
+  background: var(--ink-muted);
+  transform: translateX(-0.5px);
+  transition: left var(--d-slow) var(--ease);
+}
+
+/* ---------- numbers --------------------------------------------- */
+
+.sb__nums {
+  display: flex;
+  align-items: baseline;
+  gap: var(--s-2);
+  justify-content: flex-end;
+  min-width: 4.75rem;
+}
+
+.sb__value {
+  font-size: var(--t-body);
+  font-weight: 500;
+  color: var(--ink);
+  min-width: 2ch;
+  text-align: right;
+}
+
+.sb__delta {
+  font-size: var(--t-label);
+  color: var(--ink-muted);
+  min-width: 2.5ch;
+  text-align: right;
+  /* No color coding. The sign carries the information;
+     green/red would break the two-color rule (§C2). */
+}
+
+/* ---------- group ----------------------------------------------- */
+
+.sbg { display: block; }
+
+.sbg__head {
+  display: flex;
+  align-items: baseline;
+  justify-content: space-between;
+  gap: var(--s-4);
+  padding-bottom: var(--s-3);
+  border-bottom: 1px solid var(--hairline);
+  margin-bottom: var(--s-4);
+}
+
+.sbg__cols {
+  display: flex;
+  gap: var(--s-4);
+}
+.sbg__cols > span {
+  min-width: 2.5rem;
+  text-align: right;
+}
+
+.sbg__body {
+  display: flex;
+  flex-direction: column;
+  gap: var(--s-3);
+}
+
+.sbg__foot {
+  margin: var(--s-4) 0 0;
+  font-size: var(--t-label);
+  line-height: var(--lh-normal);
+  color: var(--ink-muted);
+  max-width: 46ch;
+}
+
+/* Total row: separated by a rule, slightly stronger */
+.sb--total {
+  margin-top: var(--s-2);
+  padding-top: var(--s-3);
+  border-top: 1px solid var(--hairline);
+}
+.sb--total .sb__value { font-weight: 700; }
+
+/* ---------- narrow screens -------------------------------------- */
+
+@media (max-width: 26rem) {
+  .sb {
+    grid-template-columns: 1fr auto;
+    grid-template-areas:
+      'label nums'
+      'rail  rail';
+    gap: var(--s-2) var(--s-3);
+  }
+  .sb__label { grid-area: label; }
+  .sb__nums  { grid-area: nums; }
+  .sb__rail  { grid-area: rail; }
+}

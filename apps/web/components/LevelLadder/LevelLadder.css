@@ -1,0 +1,177 @@
+/* MAX — LevelLadder  (DESIGN-BRIEF.md §K4, §C2, §D) */
+
+.ll { display: block; }
+
+.ll__head {
+  display: flex;
+  align-items: baseline;
+  justify-content: space-between;
+  gap: var(--s-4);
+  padding-bottom: var(--s-3);
+  border-bottom: 1px solid var(--hairline);
+}
+
+.ll__asof { color: var(--ink-muted); }
+
+.ll__tracks {
+  display: flex;
+  flex-direction: column;
+  gap: var(--s-8);
+  padding-top: var(--s-6);
+}
+
+/* ---------- one track ------------------------------------------- */
+
+.ll__track { display: block; }
+
+.ll__meta {
+  display: flex;
+  align-items: baseline;
+  justify-content: space-between;
+  gap: var(--s-4);
+}
+
+.ll__name { color: var(--ink); }
+
+.ll__note {
+  display: block;
+  margin-top: 2px;
+  font-size: var(--t-label);
+  color: var(--ink-muted);
+}
+
+.ll__readout {
+  display: flex;
+  align-items: baseline;
+  gap: var(--s-2);
+}
+
+.ll__band {
+  font-size: var(--t-body);
+  font-weight: 500;
+  color: var(--ink); /* "B1" bir METİN — --you dolgu/çizgi rengi (PAPIER.md §1) */
+}
+
+.ll__num {
+  font-size: var(--t-label);
+  color: var(--ink-muted);
+}
+
+.ll__locked {
+  font-family: var(--font-mono);
+  font-size: var(--t-label);
+  letter-spacing: var(--track-label);
+  color: var(--ink-muted);
+}
+
+/* ---------- rail ------------------------------------------------ */
+
+.ll__rail {
+  position: relative;
+  height: 2px;
+  margin-top: var(--s-4);
+  margin-bottom: var(--s-2);
+}
+
+/* Band segments. Hairline rules with a 1px gap between them, so the
+   six CEFR steps read as steps rather than one continuous bar. */
+.ll__seg {
+  position: absolute;
+  top: 0;
+  height: 2px;
+  background: var(--surface-raised);
+  border-right: 1px solid var(--ground);
+}
+.ll__seg:last-of-type { border-right: 0; }
+
+/* The band the user is currently standing in */
+.ll__seg[data-active] {
+  background: color-mix(in oklab, var(--you) 32%, var(--surface-raised));
+}
+
+/* Previous formal assessment — hollow */
+.ll__prev {
+  position: absolute;
+  top: 50%;
+  width: 7px;
+  height: 7px;
+  margin: -3.5px 0 0 -3.5px;
+  border: 1px solid var(--ink-faint);
+  border-radius: 50%;
+  background: var(--ground);
+}
+
+/* Current continuous estimate — filled.
+   Animates once from the previous position on mount (§D1). */
+.ll__dot {
+  position: absolute;
+  top: 50%;
+  width: 9px;
+  height: 9px;
+  margin: -4.5px 0 0 -4.5px;
+  border-radius: 50%;
+  background: var(--you);
+  box-shadow: 0 0 0 3px var(--ground);
+  transition: left var(--d-slow) var(--ease);
+}
+
+/* ---------- scale labels ---------------------------------------- */
+
+.ll__scale {
+  display: grid;
+  grid-template-columns: repeat(6, 1fr);
+}
+
+.ll__scalelabel {
+  font-size: var(--t-micro);
+  letter-spacing: var(--track-label);
+  color: var(--ink-muted);
+  text-align: center;
+}
+
+.ll__scalelabel[data-active] {
+  color: var(--ink-muted);
+}
+
+/* ---------- locked track ---------------------------------------- */
+
+/* No lock icon, no padlock animation, no "premium" treatment.
+   MAX-DIALEKT.md §V10: a locked mode is just not here yet. */
+.ll__track[data-locked] .ll__seg { background: var(--surface); }
+.ll__track[data-locked] .ll__name { color: var(--ink-muted); }
+
+/* ---------- legend ---------------------------------------------- */
+
+.ll__legend {
+  display: flex;
+  gap: var(--s-6);
+  margin-top: var(--s-8);
+  padding-top: var(--s-3);
+  border-top: 1px solid var(--hairline);
+}
+
+.ll__key {
+  display: inline-flex;
+  align-items: center;
+  gap: var(--s-2);
+}
+
+.ll__keyhollow,
+.ll__keyfilled {
+  width: 7px;
+  height: 7px;
+  border-radius: 50%;
+  flex: none;
+}
+.ll__keyhollow {
+  border: 1px solid var(--ink-faint);
+  background: transparent;
+}
+.ll__keyfilled { background: var(--you); }
+
+/* ---------- narrow screens -------------------------------------- */
+
+@media (max-width: 26rem) {
+  .ll__tracks { gap: var(--s-6); }
+  .ll__scalelabel { font-size: 0.625rem; }
+}

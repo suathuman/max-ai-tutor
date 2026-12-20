@@ -1,0 +1,36 @@
+/* MAX — CallButton (MAX-DESIGN.md §9.2) */
+
+/* Kullanıcı kararı (2026-07-30, ikinci tur — "3x daha büyüt"): CTA
+   büyütüldü (56px→96px→150px). */
+.cta {
+  width: 100%;
+  min-height: 150px;
+  display: grid;
+  grid-template-columns: 160px minmax(0, 1fr);
+  align-items: center;
+  gap: var(--s-6);
+  padding-inline: var(--s-8);
+  padding-block: var(--s-4);
+
+  background: var(--surface-raised);
+  border: 1px solid var(--hairline);
+  border-radius: var(--r-3);
+  cursor: pointer;
+
+  font-family: var(--font-mono);
+  font-size: var(--t-body);
+  font-weight: 500;
+  letter-spacing: var(--track-label);
+  text-transform: uppercase;
+  color: var(--ink);
+
+  transition: transform var(--d-instant) var(--ease), background var(--d-fast) var(--ease);
+}
+.cta:active { transform: scale(0.98); }
+
+@media (hover: hover) and (pointer: fine) {
+  .cta:hover { background: color-mix(in oklab, var(--surface-raised) 88%, var(--ink)); }
+}
+
+.cta__trace { height: 56px; min-width: 0; }
+.cta__label { text-align: right; line-height: 1.35; min-width: 0; overflow-wrap: break-word; }

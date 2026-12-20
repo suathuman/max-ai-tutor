@@ -1,0 +1,12 @@
+Max: Guten Tag. Unser Thema ist Element und Isotope. Erklären Sie bitte, was ein Element ausmacht und was Isotope sind.
+Suat: Element ist ein Stoff. Isotope sind, ähm, wenn die Elektronen anders sind.
+Max: Mhm. Was genau ist bei Isotopen anders?
+Suat: Die Elektronen. Darum sind sie geladen.
+Max: Wie viele Protonen haben Kohlenstoff-12 und Kohlenstoff-14?
+Suat: Zwölf und vierzehn.
+Max: Mhm. Was gibt die Zahl 12 bei Kohlenstoff-12 an?
+Suat: Die Protonen, glaube ich.
+Max: Im Periodensystem steht für Chlor 35,45 u. Wie kommt dieser Wert zustande?
+Suat: Weiss ich nicht. Vielleicht ist das falsch gemessen.
+Max: Was unterscheidet ein Isotop von einem Ion?
+Suat: Das ist das gleiche, oder?

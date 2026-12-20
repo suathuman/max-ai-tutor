@@ -1,0 +1,44 @@
+{
+  "name": "max",
+  "private": true,
+  "packageManager": "pnpm@9.15.9",
+  "engines": {
+    "node": ">=20"
+  },
+  "scripts": {
+    "build": "turbo run build",
+    "dev": "turbo run dev",
+    "lint": "turbo run lint",
+    "typecheck": "turbo run typecheck && npm run typecheck:edge",
+    "test": "deno test -A --no-check tests/",
+    "backfill:measurements": "tsx scripts/backfill-measurements.ts",
+    "sync-prompts": "tsx scripts/sync-prompts.ts",
+    "sync-prompts:check": "tsx scripts/sync-prompts.ts --check",
+    "sync-pass-rule": "node scripts/sync-pass-rule.mjs",
+    "sync-pass-rule:check": "node scripts/sync-pass-rule.mjs --check",
+    "prompt-snapshot": "node --env-file=.env.local scripts/prompt-snapshot.mjs",
+    "prompt-diff": "node scripts/prompt-diff.mjs",
+    "golden-session": "node --env-file=.env.local scripts/golden-session.mjs",
+    "golden:record": "node --env-file=.env.local scripts/golden/compare.mjs --record",
+    "golden:compare": "node --env-file=.env.local scripts/golden/compare.mjs",
+    "rls:leak-test": "node --env-file=.env.local scripts/rls-leak-test.mjs",
+    "exam:material": "node --env-file=.env.local scripts/exam-material.mjs",
+    "sb:login": "npx --yes supabase@latest login",
+    "sb:deploy": "npx --yes supabase@latest functions deploy --use-api --project-ref YOUR_PROJECT_REF",
+    "sb:list": "npx --yes supabase@latest functions list --project-ref YOUR_PROJECT_REF",
+    "exam:config": "node --env-file=.env.local scripts/exam-config.mjs",
+    "lang:level": "node --env-file=.env.local scripts/lang-level.mjs",
+    "typecheck:edge": "npx --yes deno@2 check supabase/functions/*/index.ts supabase/functions/_shared/*.ts",
+    "typecheck:packages": "turbo run typecheck",
+    "exam:sync": "node --env-file=.env.local scripts/exam-sync.mjs",
+    "exam:leak-check": "node --env-file=.env.local scripts/exam-leak-check.mjs"
+  },
+  "devDependencies": {
+    "turbo": "^2.3.0",
+    "typescript": "^5.7.0",
+    "tsx": "^4.19.2"
+  },
+  "dependencies": {
+    "@supabase/supabase-js": "^2.47.10"
+  }
+}

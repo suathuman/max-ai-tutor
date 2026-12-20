@@ -1,0 +1,21 @@
+const fs = require("fs");
+const E = JSON.parse(fs.readFileSync("eski.json")), A = JSON.parse(fs.readFileSync("alt.json")), N = JSON.parse(fs.readFileSync("neu.json"));
+const j = (x) => JSON.stringify(x);
+const diff = (a, b, name) => { const ks = new Set([...Object.keys(a), ...Object.keys(b)]); const d = [...ks].filter((k) => j(a[k]) !== j(b[k])); console.log(`${name}: ${ks.size} keys, ${d.length} differ${d.length ? " → " + d.slice(0, 8).join(", ") : ""}`); return d; };
+console.log("== eski (2e248b3) vs neu-kod REGELN_ALT — must be 0 differences");
+diff(E.fortschritt, A.fortschritt, "fortschritt (full response)");
+diff(E.kalan, A.kalan, "kalanBirim");
+const flat = (S) => Object.fromEntries(Object.entries(S).flatMap(([f, m]) => Object.entries(m).map(([k, v]) => [`${f}/${k}`, v])));
+diff(flat(E.seite), flat(A.seite), "page madde+topic units");
+const strip = (p) => ({ ...p, stand: undefined });
+console.log("prognose (full object):", j(strip(E.prognose)) === j(strip(A.prognose)) ? "identical" : "DIFFERENT");
+diff(E.planDay, A.planDay, "planDay (10 days)");
+console.log("\n== brief figures (eski)");
+for (const s of ["bio-mol-01", "bio-mol-02", "bio-cell-01", "bio-cell-02"]) { const e = E.fortschritt[s].einheiten, n = N.fortschritt[s].einheiten; console.log(s, "eski", e.gesamt, e.sitzt, e.unsicher, "kalan", E.kalan[s], "| neu", n.gesamt, n.sitzt, n.unsicher, "kalan", N.kalan[s], "| lernStand alt", j(A.lernStand[s]), "neu", j(N.lernStand[s])); }
+console.log("\n== neu: real page (REGELN) vs ladeFachEinheiten(REGELN)");
+diff(flat(N.seiteEcht), flat(N.seite), "page vs lib");
+console.log("\n== eski vs neu (rule on)");
+diff(E.fortschritt, N.fortschritt, "fortschritt"); diff(E.kalan, N.kalan, "kalan"); diff(flat(E.seite), flat(N.seite), "page");
+const ls = Object.keys(N.lernStand).filter((k) => j(A.lernStand[k]) !== j(N.lernStand[k])); console.log("lernStand differ:", ls.join(", "));
+diff(E.planDay, N.planDay, "planDay");
+for (const d of Object.keys(N.planDay)) if (j(E.planDay[d]) !== j(N.planDay[d])) console.log(d, "eski:", E.planDay[d]?.subtopicId, E.planDay[d]?.kind, E.planDay[d]?.reason, "| neu:", N.planDay[d]?.subtopicId, N.planDay[d]?.kind, N.planDay[d]?.reason);

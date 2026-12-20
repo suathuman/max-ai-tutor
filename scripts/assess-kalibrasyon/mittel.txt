@@ -1,0 +1,16 @@
+Max: Guten Tag. Unser Thema ist Element und Isotope. Erklären Sie bitte, was ein Element ausmacht und was Isotope sind.
+Suat: Ein Element hat immer gleich viele Protonen. Isotope sind Atome von einem Element mit verschiedenen Neutronen.
+Max: Mhm. Können Sie das etwas genauer ausführen?
+Suat: Ja, also die Neutronen sind anders, darum ist die Masse anders. Zum Beispiel Kohlenstoff 12 und 14.
+Max: Warum verhalten sich Isotope chemisch praktisch gleich?
+Suat: Ähm, weil sie das gleiche Element sind?
+Max: Was bestimmt denn das chemische Verhalten eines Atoms?
+Suat: Die Elektronen. Und die Elektronen sind gleich, weil die Protonen gleich sind. Also verhalten sie sich gleich.
+Max: Im Periodensystem steht für Chlor 35,45 u. Wie kommt dieser Wert zustande?
+Suat: Das ist ein Durchschnitt, weil es verschiedene Chlor gibt, Chlor 35 und Chlor 37.
+Max: Und welches kommt häufiger vor?
+Suat: Ich glaube Chlor 35, weil der Wert näher bei 35 ist.
+Max: Mhm. Wo spielt der Unterschied zwischen Isotopen praktisch eine Rolle?
+Suat: Ich weiss nicht genau. Vielleicht bei der Altersbestimmung mit Kohlenstoff 14?
+Max: Und wie funktioniert das?
+Suat: Der Kohlenstoff 14 wird weniger mit der Zeit. Mehr weiss ich nicht.
